@@ -4,233 +4,306 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Plano Estratégico · Infoproduto Arquitetura</title>
-<meta name="description" content="Plano para construir do zero a audiência e a esteira de produtos digitais de uma arquiteta com grandes projetos no portfólio.">
+<title>Kelly Matusiak · Plano Estratégico Integrado</title>
+<meta name="description" content="Posicionamento, ecossistema de produtos e construção de audiência do zero: do escritório autoral à Academy para arquitetos.">
+<meta name="theme-color" content="#0b0908">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap">
 <style>
 :root{
-  --ink:#3b2a22; --ink-2:#5c463a; --muted:#8a7264;
-  --dark:#3d2b22; --dark-2:#4a3428; --dark-3:#2e2019;
-  --cream:#faf6f1; --sand:#efe5db; --line:#e6d9cc;
-  --accent:#b8865f; --accent-soft:#d4bba6; --gold:#e2c7ad;
-  --rose:#f2e4dc; --beige:#ede1d4; --sage:#e6e9e1; --sage-ink:#5d6b55;
+  --bg:#0b0908; --bg-2:#110e0c; --surf:#171310; --surf-2:#1d1814;
+  --line:rgba(226,199,173,.12); --line-2:rgba(226,199,173,.22);
+  --tx:#efe6dc; --tx-2:#c9bbae; --mut:#8f8075;
+  --cu:#c4956d; --gold:#e2c7ad;
+  --t-rose:#1c1512; --t-beige:#1b1713; --t-sage:#141714;
   --serif:"Lora",Georgia,serif; --sans:"DM Sans",system-ui,sans-serif;
   --ease:cubic-bezier(.22,1,.36,1);
-  --wrap:1120px;
-  --fade:linear-gradient(to right,transparent 0,#000 22%,#000 78%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 16%,#000 74%,transparent 100%);
+  --wrap:1180px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
-body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx-2);font-family:var(--sans);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-strong,b{font-weight:600;color:var(--ink)}
-em{font-style:italic}
+strong,b{font-weight:600;color:var(--tx)}
+::selection{background:var(--cu);color:#0b0908}
 .wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
-::selection{background:var(--gold);color:var(--dark)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-/* progress + nav */
-.progress{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:60}
-.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .5s var(--ease),border-color .5s var(--ease),color .5s var(--ease);border-bottom:1px solid transparent;color:#f3e8dd}
-.nav.solid{background:rgba(250,246,241,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line);color:var(--ink)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:32px;transition:height .5s var(--ease)}
-.nav.solid .wrap{height:60px}
-.brand,.nav ul a{line-height:1;display:block;white-space:nowrap}
-.brand{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;white-space:nowrap}
-.nav ul{display:flex;align-items:center;gap:20px;list-style:none;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
-.nav ul a{position:relative;padding:6px 0}
-.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+/* NAV */
+.progress{position:fixed;top:0;left:0;height:1px;width:100%;background:var(--cu);transform-origin:0 50%;transform:scaleX(0);z-index:70}
+.nav{position:fixed;inset:0 0 auto 0;z-index:60;border-bottom:1px solid transparent;transition:background .5s var(--ease),border-color .5s var(--ease)}
+.nav.solid{background:rgba(11,9,8,.8);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:32px;transition:height .5s var(--ease)}
+.nav.solid .wrap{height:62px}
+.brand{display:flex;align-items:baseline;gap:12px;white-space:nowrap;line-height:1}
+.brand b{font-family:var(--serif);font-weight:400;font-size:19px;color:var(--tx)}
+.brand span{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
+.nav ul{display:flex;align-items:center;gap:22px;list-style:none}
+.nav ul a{display:block;position:relative;padding:6px 0;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--tx-2);line-height:1;white-space:nowrap;transition:color .3s}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--cu);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.nav ul a:hover,.nav ul a.on{color:var(--tx)}
 .nav ul a:hover::after,.nav ul a.on::after{transform:scaleX(1)}
-.nav ul a{opacity:.72;transition:opacity .3s}
-.nav ul a:hover,.nav ul a.on{opacity:1}
-.nav ul a.on{color:var(--accent)}
-@media(max-width:1240px){.nav ul{gap:14px;letter-spacing:.06em}.brand{letter-spacing:.18em}}
-@media(max-width:1100px){.nav ul{display:none}}
+.burger{display:none;background:none;border:0;color:var(--tx);width:40px;height:40px;cursor:pointer;position:relative}
+.burger i{position:absolute;left:10px;right:10px;height:1px;background:currentColor;transition:transform .4s var(--ease),top .4s var(--ease)}
+.burger i:first-child{top:16px}.burger i:last-child{top:23px}
+.menu-open .burger i:first-child{top:20px;transform:rotate(45deg)}
+.menu-open .burger i:last-child{top:20px;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;z-index:55;background:rgba(11,9,8,.97);display:flex;align-items:center;opacity:0;pointer-events:none;transition:opacity .5s var(--ease);overflow:auto}
+.menu-open .drawer{opacity:1;pointer-events:auto}
+.drawer ol{list-style:none;width:min(560px,100% - 48px);margin:90px auto 40px}
+.drawer a{display:flex;gap:18px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:21px;color:var(--tx)}
+.drawer a span{font-family:var(--sans);font-size:11px;color:var(--cu);letter-spacing:.1em;width:22px}
+@media(max-width:1160px){.nav ul{display:none}.burger{display:block}}
+@media(max-width:480px){.brand span{display:none}}
 
-/* type */
-.eyebrow{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--accent)}
-h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--ink);line-height:1.12;letter-spacing:-.01em}
-h2{font-size:clamp(34px,4.6vw,52px);margin-top:14px}
-h2+.rule{width:80px;height:2px;background:var(--accent);margin:22px 0 30px}
-h3{font-size:clamp(22px,2.2vw,26px);margin-bottom:12px}
-h4{font-size:19px;margin-bottom:10px}
-.lead{font-size:clamp(17px,1.6vw,19.5px);color:var(--ink-2);max-width:820px}
-.note{font-family:var(--sans);font-style:italic;font-size:14px;color:var(--muted);margin-top:16px;max-width:860px}
-.sub-h{font-family:var(--serif);font-size:24px;margin:60px 0 18px}
+/* TYPE */
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:var(--cu)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--cu);flex:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--tx);line-height:1.1;letter-spacing:-.012em}
+h2{font-size:clamp(34px,4.8vw,60px);margin-top:22px;max-width:16ch}
+h2.wide{max-width:none}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+h3{font-size:clamp(21px,2vw,25px);margin-bottom:12px}
+h4{font-size:18px;margin-bottom:8px}
+h5{font-family:var(--sans);font-weight:600;font-size:15.5px;color:var(--tx);margin-bottom:8px}
+.lead{font-size:clamp(17px,1.5vw,19.5px);color:var(--tx-2);max-width:760px;margin-top:26px;font-weight:300;line-height:1.7}
+.note{font-style:italic;font-size:13.5px;color:var(--mut);margin-top:18px;max-width:900px;line-height:1.6}
+.sub-h{font-family:var(--serif);font-size:clamp(22px,2.2vw,27px);color:var(--tx);margin:84px 0 22px;display:flex;align-items:baseline;gap:16px}
+.sub-h::after{content:"";flex:1;height:1px;background:var(--line)}
+.block{padding:150px 0;position:relative}
+.block.t{padding-top:50px}
+.alt{background:var(--bg-2)}
+.mt-s{margin-top:20px}.mt-m{margin-top:48px}.mt-l{margin-top:72px}
 
-section{position:relative}
-.block{padding:120px 0}
-.block.tight{padding-top:40px}
+/* PHOTOS — borderless, blended into black */
+.photo{position:relative;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 68%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 12%,#000 68%,transparent 100%);
+  mask-composite:intersect}
+.photo img{width:100%;height:116%;object-fit:cover;filter:saturate(.82) contrast(1.06) brightness(.9);will-change:transform}
+.photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 70% 65% at 50% 40%,transparent 40%,rgba(11,9,8,.55) 100%),linear-gradient(180deg,rgba(196,149,109,.06),rgba(11,9,8,.2))}
+.js .reveal-img{opacity:0}
 
 /* HERO */
-.hero{min-height:100svh;background:var(--dark);color:#f3e8dd;display:flex;align-items:stretch;overflow:hidden;position:relative}
-.hero .grain{position:absolute;inset:0;background:radial-gradient(1200px 700px at 78% 40%,rgba(184,134,95,.18),transparent 60%),radial-gradient(800px 600px at 10% 100%,rgba(0,0,0,.25),transparent 70%)}
-.hero .wrap{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;padding:120px 0 110px}
-.hero .eyebrow{color:#cdb6a3;font-weight:500}
-.hero h1{color:#fbf5ee;font-size:clamp(38px,6.6vw,88px);line-height:1.04;margin:34px 0 30px}
-.hero h1 em{color:var(--gold)}
-.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(900px 600px at 80% 35%,rgba(196,149,109,.12),transparent 65%),var(--bg)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:130px 0 110px}
+.hero h1{font-size:clamp(44px,7vw,104px);line-height:1;margin:34px 0;letter-spacing:-.02em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
 .hero h1 .ln>span{display:inline-block}
-.hero p.sub{color:#d9c8b9;font-size:clamp(16px,1.5vw,18.5px);max-width:520px}
-.hero .meta{display:flex;justify-content:space-between;gap:20px;margin-top:64px;padding-top:20px;border-top:1px solid rgba(226,199,173,.22);font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:#bda594;max-width:560px}
-.hero-photo{position:relative;justify-self:end;width:min(430px,100%)}
-.hero-photo .frame{position:relative;overflow:hidden;aspect-ratio:559/669;-webkit-mask-image:var(--fade);mask-image:var(--fade);-webkit-mask-composite:source-in;mask-composite:intersect}
-.hero-photo img{width:100%;height:112%;object-fit:cover;object-position:50% 20%;will-change:transform}
-.hero-photo figcaption{position:absolute;left:-28px;bottom:36px;background:var(--cream);color:var(--ink);padding:14px 18px;border-radius:10px;font-family:var(--serif);font-size:15px;line-height:1.35;box-shadow:0 20px 40px -18px rgba(0,0,0,.5);max-width:230px}
-.hero-photo figcaption span{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;font-weight:600}
-.scroll-cue{position:absolute;left:50%;bottom:44px;z-index:3;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(rgba(226,199,173,0),rgba(226,199,173,.7));overflow:hidden}
-.scroll-cue::after{content:"";position:absolute;left:0;top:-46px;width:1px;height:46px;background:#fff;animation:cue 2.2s var(--ease) infinite}
-@keyframes cue{to{top:46px}}
+.hero .sub{font-size:clamp(16px,1.45vw,19px);color:var(--tx-2);max-width:500px;font-weight:300}
+.hero .meta{display:flex;gap:48px;margin-top:60px;padding-top:22px;border-top:1px solid var(--line);max-width:520px}
+.hero .meta div{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+.hero .meta b{display:block;font-family:var(--serif);font-weight:400;font-size:16px;letter-spacing:0;text-transform:none;color:var(--tx);margin-top:6px}
+.hero-photo{justify-self:end;width:min(500px,100%);position:relative}
+.hero-photo .photo{aspect-ratio:559/669}
+.hero-photo .photo img{object-position:50% 18%}
+.hero-tag{position:absolute;left:-4%;bottom:14%;z-index:3;font-family:var(--serif);font-style:italic;font-size:clamp(16px,1.4vw,19px);color:var(--gold);line-height:1.4}
+.hero-tag small{display:block;font-family:var(--sans);font-style:normal;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.scroll-cue{position:absolute;left:50%;bottom:34px;z-index:3;width:1px;height:52px;background:var(--line-2);overflow:hidden}
+.scroll-cue::after{content:"";position:absolute;left:0;top:-52px;width:1px;height:52px;background:var(--gold);animation:cue 2.4s var(--ease) infinite}
+@keyframes cue{to{top:52px}}
 @media(max-width:900px){
-  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:56px;padding:110px 0 90px}
-  .hero-photo{justify-self:start;width:min(360px,86%)}
-  .hero-photo figcaption{left:auto;right:-18px}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);padding:96px 0 90px;gap:0}
+  .hero-photo{justify-self:center;width:min(400px,100%);order:-1;margin-bottom:-70px}
+  .hero-tag{display:none}
+  .hero .meta{gap:28px}
+  .scroll-cue{display:none}
 }
 
+/* MARQUEE */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:26px 0;background:var(--bg)}
+.marquee .track{display:flex;width:max-content;animation:mq 40s linear infinite}
+.marquee span{font-family:var(--serif);font-size:clamp(22px,2.6vw,34px);color:var(--tx);white-space:nowrap;padding:0 34px;display:flex;align-items:center;gap:68px}
+.marquee span::after{content:"✦";font-size:12px;color:var(--cu);font-style:normal}
+.marquee span:nth-child(even){font-style:italic;color:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
 /* SUMÁRIO */
-.toc-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+.toc-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:72px;align-items:start;margin-top:56px}
 .toc{list-style:none;border-top:1px solid var(--line)}
-.toc a{display:grid;grid-template-columns:52px 1fr auto;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:18px;transition:padding .45s var(--ease),background .45s var(--ease)}
-.toc a span:first-child{color:var(--accent);font-size:16px}
-.toc a span:last-child{font-family:var(--sans);font-size:14px;color:var(--muted)}
-.toc a:hover{padding-left:16px;background:var(--sand)}
-.thesis{background:var(--dark-2);color:#f1e5d9;border-radius:14px;padding:40px 40px 44px;position:sticky;top:110px}
-.thesis h3{color:#fbf3ea;font-size:24px}
-.thesis p{font-size:18px;line-height:1.7}
-.thesis strong{color:#fff}
-.thesis .q{font-family:var(--serif);font-size:84px;line-height:.6;color:var(--accent);display:block;height:34px}
-@media(max-width:900px){.toc-grid{grid-template-columns:1fr}.thesis{position:static}}
+.toc a{display:grid;grid-template-columns:54px 1fr auto;align-items:baseline;padding:15px 6px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:18.5px;color:var(--tx);transition:padding .5s var(--ease),background .5s var(--ease)}
+.toc a span:first-child{font-family:var(--sans);font-size:12px;color:var(--cu);letter-spacing:.08em}
+.toc a span:last-child{font-family:var(--sans);font-size:13px;color:var(--mut);transition:transform .5s var(--ease),color .3s}
+.toc a:hover{padding-left:18px;background:var(--surf)}
+.toc a:hover span:last-child{transform:translateX(-6px);color:var(--cu)}
+.thesis{position:sticky;top:110px;padding:44px 42px;border:1px solid var(--line-2);background:linear-gradient(160deg,var(--surf-2),var(--bg-2))}
+.thesis .q{font-family:var(--serif);font-size:96px;line-height:.5;color:var(--cu);height:40px;display:block}
+.thesis h3{font-size:22px;margin-bottom:18px}
+.thesis p{font-size:17px;line-height:1.75}
+.thesis p+p{margin-top:16px}
+@media(max-width:900px){.toc-grid{grid-template-columns:minmax(0,1fr);gap:48px}.thesis{position:static;padding:34px 26px}}
 
-/* cards */
-.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:860px){.grid-2,.grid-3{grid-template-columns:1fr}}
-.card{border-radius:14px;padding:32px 32px 34px;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
-.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(61,43,34,.35)}
-.c-rose{background:var(--rose)}.c-beige{background:var(--beige)}.c-sage{background:var(--sage)}.c-soft{background:#f3ebe3}
-.card h3,.card h4{margin-bottom:12px}
+/* CARDS */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:980px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.g2,.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.g4{grid-template-columns:minmax(0,1fr)}}
+.card{position:relative;padding:34px 32px 36px;border:1px solid var(--line);background:var(--surf);transition:border-color .5s var(--ease),transform .6s var(--ease)}
+.card:hover{border-color:var(--line-2);transform:translateY(-3px)}
+.card.rose{background:var(--t-rose)}.card.beige{background:var(--t-beige)}.card.sage{background:var(--t-sage)}
+.card.accent{background:linear-gradient(160deg,#2a1f18,#16110e);border-color:rgba(196,149,109,.35)}
+.card > p{font-size:15.5px}
 .card p+p{margin-top:12px}
-ul.dots{list-style:none;margin-top:10px}
-ul.dots li{position:relative;padding-left:18px;margin:8px 0;font-size:16px;line-height:1.55}
-ul.dots li::before{content:"";position:absolute;left:2px;top:.68em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
-.card > p{font-size:16px}
-.tag{display:inline-block;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:rgba(184,134,95,.16);color:var(--ink-2);margin-bottom:14px}
-.c-sage .tag{background:rgba(93,107,85,.14);color:var(--sage-ink)}
-.dark{background:var(--dark-2);color:#eadccf;border-radius:14px;padding:38px 40px}
-.dark h3,.dark h4{color:#fbf3ea}
-.dark strong{color:#fff}
-.dark .tag{background:var(--rose);color:var(--ink)}
-.dark ul.dots li::before{background:var(--accent-soft)}
+.tag{display:inline-block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--cu);margin-bottom:16px}
+.tag.pill{border:1px solid rgba(196,149,109,.4);padding:6px 12px;border-radius:999px;letter-spacing:.14em}
+ul.dots{list-style:none;margin-top:12px}
+ul.dots li{position:relative;padding-left:20px;margin:9px 0;font-size:15.5px;line-height:1.55}
+ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:1px;background:var(--cu)}
+.quote{margin-top:16px;border-left:1px solid var(--cu);padding-left:16px;font-family:var(--serif);font-style:italic;color:var(--gold);font-size:17px;line-height:1.55}
+.panel{padding:44px 48px;border:1px solid rgba(196,149,109,.3);background:linear-gradient(135deg,#231a14 0%,#120e0c 70%)}
+.panel h3{font-size:clamp(22px,2.2vw,28px)}
+.panel p{font-size:17px;line-height:1.75}
+@media(max-width:700px){.panel{padding:32px 24px}.card{padding:28px 24px}}
 
-/* tables */
-.tbl{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
-.tbl th{text-align:left;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600;padding:12px 14px;border-bottom:1.5px solid var(--accent)}
-.tbl td{padding:16px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2);line-height:1.55}
-.tbl td:first-child{font-weight:600;color:var(--ink)}
+/* TABLES */
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{text-align:left;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--cu);font-weight:500;padding:14px 16px;border-bottom:1px solid rgba(196,149,109,.45)}
+.tbl td{padding:17px 16px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--tx-2);line-height:1.55}
+.tbl td:first-child{color:var(--tx);font-weight:500}
 .tbl tbody tr{transition:background .4s var(--ease)}
-.tbl tbody tr:nth-child(odd){background:#f6efe8}
-.tbl tbody tr:hover{background:var(--sand)}
-.card .tbl tbody tr:nth-child(odd){background:rgba(255,255,255,.45)}
+.tbl tbody tr:hover{background:rgba(226,199,173,.04)}
+.tbl .r{text-align:right}
+.tbl .price{font-family:var(--serif);color:var(--gold);white-space:nowrap;font-size:16px}
+.tbl .num{font-family:var(--serif);color:var(--cu)!important;font-size:16px;width:56px;font-weight:400!important}
+.tbl td.num + td{color:var(--tx);font-weight:500}
+.tbl tr.total td{color:var(--tx);font-weight:600;border-top:1px solid rgba(196,149,109,.45);border-bottom:0}
+.wbar{display:flex;align-items:center;gap:10px;color:var(--tx)}
+.wbar span{display:block;height:2px;background:var(--cu);width:calc(var(--w) * 2.4px)}
 @media(max-width:760px){
   .tbl thead{display:none}
   .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
-  .tbl tbody tr{background:#f6efe8!important;border-radius:12px;padding:14px 16px;margin-bottom:12px;border:1px solid var(--line)}
-  .tbl td{border:0;padding:6px 0}
-  .tbl td[data-l]::before{content:attr(data-l);display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:2px}
-  .tbl td:first-child::before{display:none}
-  .tbl td:first-child{font-family:var(--serif);font-size:18px;font-weight:500}
+  .tbl tbody tr{border:1px solid var(--line);background:var(--surf);padding:16px 18px;margin-bottom:10px}
+  .tbl td{border:0!important;padding:5px 0;text-align:left!important}
+  .tbl td[data-l]::before{content:attr(data-l);display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--cu);margin-bottom:2px;font-family:var(--sans)}
+  .tbl td:first-child{font-family:var(--serif);font-size:18px;font-weight:400}
+  .tbl .num{width:auto;font-size:13px!important}
+  .tbl td.num + td{font-family:var(--serif);font-size:18px;font-weight:400}
 }
+.rate{display:inline-flex;gap:5px}
+.rate i{width:10px;height:10px;border-radius:50%;border:1px solid var(--cu);display:block}
+.rate i.f{background:var(--cu)}
 
-/* rating dots */
-.rate{display:inline-flex;gap:5px;white-space:nowrap}
-.rate i{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--accent);display:block}
-.rate i.f{background:var(--accent)}
+/* CHAPTER */
+.chapter{position:relative;padding:190px 0 170px;overflow:hidden;border-top:1px solid var(--line);background:radial-gradient(800px 500px at 15% 60%,rgba(196,149,109,.08),transparent 70%),var(--bg)}
+.chapter .num{position:absolute;right:-2vw;top:50%;margin-top:-.42em;font-family:var(--serif);font-size:clamp(220px,34vw,520px);line-height:.84;color:transparent;-webkit-text-stroke:1px rgba(196,149,109,.24);pointer-events:none;user-select:none}
+.chapter h2{font-size:clamp(42px,6.4vw,84px);max-width:13ch;margin-top:26px;position:relative}
+.chapter p{font-size:clamp(17px,1.5vw,20px);color:var(--tx-2);max-width:560px;margin-top:28px;font-weight:300;position:relative}
+@media(max-width:760px){.chapter{padding:130px 0 120px}.chapter .num{right:-10vw;opacity:.7}}
 
-/* DIVIDER (chapter) */
-.chapter{background:var(--sand);padding:160px 0 150px;overflow:hidden}
-.chapter .num{font-family:var(--serif);font-size:clamp(120px,16vw,220px);line-height:.8;color:var(--accent-soft);display:block}
-.chapter h2{font-size:clamp(42px,6vw,72px);margin-top:10px}
-.chapter p{color:var(--ink-2);font-size:clamp(17px,1.5vw,19px);max-width:560px;margin-top:22px}
-.chapter-split{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
-@media(max-width:900px){.chapter-split{grid-template-columns:1fr}.chapter{padding:110px 0}}
+/* SPLIT */
+.split{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:80px;align-items:start}
+.split .side{position:sticky;top:96px}
+.split .side .photo{aspect-ratio:557/724;max-width:440px}
+.split .side .photo img{object-position:50% 30%}
+.cap{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--mut);max-width:440px;text-align:center}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr);gap:10px}.split .side{position:relative;top:0;margin-bottom:36px}.split .side .photo{max-width:360px;margin:0 auto}.cap{margin:0 auto}}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr)}
+.ba .arrow{display:flex;align-items:center;justify-content:center;color:var(--cu);font-size:22px}
+@media(max-width:700px){.ba{grid-template-columns:minmax(0,1fr)}.ba .arrow{transform:rotate(90deg);height:44px}}
+.declare{margin-top:18px;padding:40px 44px;border-left:1px solid var(--cu);background:linear-gradient(90deg,rgba(196,149,109,.09),transparent)}
+.declare small{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--cu)}
+.declare p{font-family:var(--serif);font-size:clamp(20px,2vw,25px);line-height:1.5;color:var(--tx);margin-top:14px}
+@media(max-width:700px){.declare{padding:28px 22px}}
 
-/* photo blocks */
-.ph{position:relative;overflow:hidden;-webkit-mask-image:var(--fade);mask-image:var(--fade);-webkit-mask-composite:source-in;mask-composite:intersect}
-.ph img{width:100%;height:118%;object-fit:cover;will-change:transform}
-.ph-wrap{position:relative;max-width:440px}
-.ph-cap{margin-top:6px;text-align:center;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-.js .reveal-img{clip-path:inset(100% 0 0 0)}
+/* FLOW */
+.flow{display:flex;align-items:center;flex-wrap:wrap}
+.flow .n{flex:1;min-width:120px;text-align:center;padding:22px 14px;border:1px solid var(--line-2);font-family:var(--serif);font-size:18px;color:var(--tx);background:var(--surf)}
+.flow .n:last-child{background:linear-gradient(160deg,#2a1f18,#16110e);border-color:rgba(196,149,109,.45);color:var(--gold)}
+.flow .a{width:36px;text-align:center;color:var(--cu)}
+@media(max-width:760px){.flow{flex-direction:column;align-items:stretch}.flow .a{width:auto;transform:rotate(90deg);padding:4px 0}}
 
-/* positioning */
-.pos-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
-.pos-grid .ph-wrap{position:sticky;top:110px}
-@media(max-width:900px){.pos-grid{grid-template-columns:1fr;gap:48px}.pos-grid .ph-wrap{position:relative;top:0;max-width:340px}}
-.declare{background:var(--beige);border-radius:14px;padding:38px 40px}
-.declare h4{font-size:20px}
-.declare p{font-family:var(--serif);font-size:clamp(20px,2vw,24px);line-height:1.5;color:var(--ink)}
-.promise{list-style:none}
-.promise li{font-family:var(--serif);font-size:clamp(19px,1.8vw,22px);padding:16px 0 16px 34px;border-bottom:1px solid var(--line);position:relative;color:var(--ink)}
-.promise li::before{content:"“";position:absolute;left:0;top:6px;font-size:40px;color:var(--accent);line-height:1}
+/* VENDER */
+.vender{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.vl{position:relative;padding:36px 32px 38px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;transition:background .6s var(--ease)}
+.vl .L{font-family:var(--serif);font-size:96px;line-height:.85;color:var(--cu);display:block;margin-bottom:22px;transition:color .5s var(--ease),transform .7s var(--ease)}
+.vl h4{font-family:var(--sans);font-weight:600;font-size:16px;color:var(--tx)}
+.vl p{font-size:15px}
+.vl:hover{background:var(--surf)}
+.vl:hover .L{color:var(--gold);transform:translateY(-4px)}
+.vl small{position:absolute;top:30px;right:28px;font-size:10.5px;letter-spacing:.2em;color:var(--mut)}
+@media(max-width:860px){.vender{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.vender{grid-template-columns:minmax(0,1fr)}.vl .L{font-size:72px}}
 
-/* stairs */
-.stairs{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-items:end;height:440px;margin-top:20px}
-.step{border-radius:12px 12px 0 0;padding:20px 18px;display:flex;flex-direction:column;justify-content:flex-start;transform-origin:bottom;position:relative}
-.step small{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2);margin-bottom:6px}
-.step b{font-family:var(--serif);font-weight:400;font-size:clamp(17px,1.7vw,22px);line-height:1.2;color:var(--ink)}
-.step em{font-style:normal;font-weight:600;font-size:14px;color:#7a5a46;margin-top:8px}
-.s1{height:38%;background:#f2e4dc}.s2{height:52%;background:#ede1d4}.s3{height:66%;background:#e1cfbd}.s4{height:80%;background:#c9ad93}.s5{height:100%;background:#8b6a55}
-.s5 small,.s5 b,.s5 em{color:#fbf3ea}
+/* STAIRS */
+.stairs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end;height:460px}
+.step{padding:22px 20px;display:flex;flex-direction:column;transform-origin:bottom;border:1px solid var(--line-2);border-bottom:0;background:linear-gradient(180deg,var(--surf-2),var(--bg))}
+.step small{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.step b{font-family:var(--serif);font-weight:400;font-size:clamp(17px,1.7vw,22px);line-height:1.2;color:var(--tx)}
+.step em{font-style:normal;font-family:var(--serif);font-size:16px;color:var(--gold);margin-top:10px}
+.s1{height:36%}.s2{height:51%}.s3{height:66%}.s4{height:82%}.s5{height:100%;background:linear-gradient(180deg,#3a2a1f,#17110d);border-color:rgba(196,149,109,.5)}
+.stairs-base{height:1px;background:rgba(196,149,109,.5)}
 @media(max-width:760px){
-  .stairs{grid-template-columns:1fr;height:auto;gap:10px}
-  .step{height:auto!important;border-radius:12px;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
-  .step small{width:100%}
-  .s1{margin-right:40%}.s2{margin-right:30%}.s3{margin-right:20%}.s4{margin-right:10%}
+  .stairs{grid-template-columns:minmax(0,1fr);height:auto;gap:8px}
+  .step{height:auto!important;border-bottom:1px solid var(--line-2)}
+  .s1{margin-right:36%}.s2{margin-right:27%}.s3{margin-right:18%}.s4{margin-right:9%}
+  .stairs-base{display:none}
 }
 
-/* weight bars */
-.wbar{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink)}
-.wbar span{display:block;height:6px;border-radius:3px;background:var(--accent);width:calc(var(--w) * 2.2px);transform-origin:left}
-.js .wbar span{transform:scaleX(0);transition:transform 1.2s var(--ease)}
-.js .wbar.go span{transform:scaleX(1)}
+/* KPI */
+.kpi{padding:40px 28px;text-align:center}
+.kpi .big{font-family:var(--serif);font-size:clamp(38px,4.2vw,54px);color:var(--tx);line-height:1}
+.kpi small{display:block;margin-top:14px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}
 
-/* timeline */
-.tl{position:relative;margin-top:20px}
-.tl-row{display:grid;grid-template-columns:240px 1fr;gap:40px;padding:34px 0;border-bottom:1px solid var(--line)}
-.tl-row:last-child{border-bottom:0}
-.tl-row .when small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:600}
-.tl-row .when h3{font-size:clamp(28px,3vw,36px);margin-top:6px;color:var(--ink-2)}
-.tl-row ul.dots{margin-top:0;border-left:1px solid var(--accent-soft);padding-left:28px}
-@media(max-width:760px){.tl-row{grid-template-columns:1fr;gap:16px}.tl-row ul.dots{padding-left:18px}}
+/* IG mock */
+.ig{display:grid;grid-template-columns:120px minmax(0,1fr);gap:34px;align-items:center;padding:40px 44px;border:1px solid var(--line-2);background:var(--surf)}
+.ig .av{width:120px;height:120px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--cu),var(--gold),#7a5a46,var(--cu))}
+.ig .av img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid var(--surf)}
+.ig .h{font-size:11px;letter-spacing:.14em;color:var(--cu)}
+.ig h4{font-size:22px;margin:6px 0 10px}
+.ig p{font-size:15.5px;line-height:1.6}
+.ig .hl{display:flex;gap:16px;margin-top:22px;flex-wrap:wrap}
+.ig .hl span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;color:var(--mut)}
+.ig .hl span::before{content:"";width:46px;height:46px;border-radius:50%;border:1px solid var(--line-2);background:radial-gradient(circle,#2a1f18,#120e0c)}
+@media(max-width:700px){.ig{grid-template-columns:minmax(0,1fr);padding:28px 22px;gap:20px}.ig .av{width:96px;height:96px}}
 
-/* KPIs */
-.kpi{text-align:center;padding:40px 20px}
-.kpi .big{font-family:var(--serif);font-size:clamp(36px,4vw,48px);color:var(--ink);line-height:1}
-.kpi small{display:block;margin-top:12px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+/* IDEAS */
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ideas h4{font-family:var(--sans);font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--cu);font-weight:500;padding-bottom:14px;border-bottom:1px solid rgba(196,149,109,.45);margin:0}
+.ideas ol{list-style:none}
+.ideas li{display:grid;grid-template-columns:34px 1fr;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5;transition:color .3s,padding .5s var(--ease)}
+.ideas li span{font-family:var(--serif);color:var(--cu)}
+.ideas li:hover{color:var(--tx);padding-left:6px}
+@media(max-width:900px){.ideas{grid-template-columns:minmax(0,1fr)}}
 
-/* closing */
-.closing{background:var(--dark);color:#d9c8b9;padding:120px 0 60px;overflow:hidden;position:relative}
-.closing-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-.closing h2{color:#fbf5ee}
-.closing h2 em{color:var(--gold)}
-.closing .eyebrow{color:#cdb6a3}
-.closing ul.dots li{color:#eadccf;font-size:17px}
-.closing .ph-cap{color:#a99282}
-.foot{display:flex;justify-content:space-between;gap:20px;margin-top:100px;padding-top:22px;border-top:1px solid rgba(226,199,173,.2);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#a99282}
-@media(max-width:900px){.closing-grid{grid-template-columns:1fr;gap:56px}.foot{flex-direction:column}}
+/* SCRIPT */
+.script{padding:64px 64px 60px;border:1px solid rgba(196,149,109,.3);background:linear-gradient(160deg,#1f1813,#0f0c0a)}
+.script p{font-family:var(--serif);font-size:clamp(19px,1.8vw,23px);line-height:1.65;color:var(--tx)}
+.script p+p{margin-top:20px}
+.script p.last{font-style:italic;color:var(--gold)}
+@media(max-width:700px){.script{padding:34px 24px}}
 
-/* reveal */
-.js .rv{opacity:0;transform:translateY(34px)}
+/* TIMELINE */
+.tl-row{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;padding:40px 0;border-bottom:1px solid var(--line)}
+.tl-row:first-child{border-top:1px solid var(--line)}
+.tl-row small{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--cu)}
+.tl-row h3{font-size:clamp(28px,3vw,38px);margin-top:10px}
+.tl-row ul.dots{margin-top:0}
+@media(max-width:760px){.tl-row{grid-template-columns:minmax(0,1fr);gap:16px}}
+.year{font-family:var(--serif);font-size:clamp(48px,5vw,68px);line-height:1;color:var(--gold);display:block;margin-bottom:16px}
+
+/* CLOSING */
+.closing{position:relative;padding:170px 0 60px;overflow:hidden;border-top:1px solid var(--line);background:radial-gradient(900px 600px at 75% 40%,rgba(196,149,109,.1),transparent 65%),var(--bg)}
+.closing-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:72px;align-items:center}
+.closing h2{font-size:clamp(44px,6vw,82px);max-width:12ch}
+.closing .body p{font-family:var(--serif);font-size:clamp(18px,1.6vw,21px);line-height:1.7;color:var(--tx-2);margin-top:20px;max-width:620px}
+.closing .body p.last{font-style:italic;color:var(--gold)}
+.closing .photo{aspect-ratio:557/724;width:100%;max-width:440px;justify-self:end}
+.closing .photo img{object-position:50% 30%}
+.foot{display:flex;justify-content:space-between;gap:20px;margin-top:130px;padding-top:24px;border-top:1px solid var(--line);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+@media(max-width:900px){.closing-grid{grid-template-columns:minmax(0,1fr);gap:20px}.closing .photo{justify-self:center;max-width:360px}.foot{flex-direction:column}}
+
+.js .rv{opacity:0;transform:translateY(30px)}
 @media (prefers-reduced-motion:reduce){
-  .js .rv{opacity:1;transform:none}
-  .js .reveal-img{clip-path:none}
-  .js .wbar span{transform:none}
-  .scroll-cue::after{animation:none}
+  .js .rv,.js .reveal-img{opacity:1;transform:none}
+  .marquee .track,.scroll-cue::after{animation:none}
 }
-.mt-s{margin-top:20px}.mt-m{margin-top:40px}.mt-l{margin-top:64px}
 </style>
 </head>
 <body>
@@ -239,634 +312,895 @@ ul.dots li::before{content:"";position:absolute;left:2px;top:.68em;width:5px;hei
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a href="#top" class="brand">Plano Estratégico · Infoproduto</a>
+    <a href="#top" class="brand"><b>Kelly Matusiak</b><span>Arquitetura &amp; Negócios</span></a>
     <ul>
-      <li><a href="#diagnostico">Diagnóstico</a></li>
-      <li><a href="#publico">Público</a></li>
-      <li><a href="#posicionamento">Posicionamento</a></li>
-      <li><a href="#esteira">Esteira</a></li>
+      <li><a href="#visao">Visão</a></li>
+      <li><a href="#ecossistema">Ecossistema</a></li>
+      <li><a href="#metodo">Método</a></li>
+      <li><a href="#publicos">Públicos</a></li>
+      <li><a href="#escada">Produtos</a></li>
+      <li><a href="#metas">Metas</a></li>
       <li><a href="#audiencia">Audiência</a></li>
-      <li><a href="#editorial">Editorial</a></li>
+      <li><a href="#editorial">Conteúdo</a></li>
       <li><a href="#trafego">Tráfego</a></li>
       <li><a href="#cronograma">90 dias</a></li>
-      <li><a href="#metricas">Métricas</a></li>
     </ul>
+    <button class="burger" id="burger" aria-label="Abrir menu"><i></i><i></i></button>
   </div>
 </header>
+<nav class="drawer" id="drawer">
+  <ol>
+    <li><a href="#visao"><span>01</span>Visão e posicionamento</a></li>
+    <li><a href="#diagnostico"><span>02</span>Diagnóstico e ponto de partida</a></li>
+    <li><a href="#ecossistema"><span>03</span>Ecossistema de negócios</a></li>
+    <li><a href="#metodo"><span>04</span>Método VENDER</a></li>
+    <li><a href="#publicos"><span>05</span>Públicos e mapa de dores</a></li>
+    <li><a href="#escada"><span>06</span>Escada de produtos e serviços</a></li>
+    <li><a href="#metas"><span>07</span>Metas e modelo de receita</a></li>
+    <li><a href="#audiencia"><span>08</span>Construção de audiência</a></li>
+    <li><a href="#editorial"><span>09</span>Linha editorial e conteúdo</a></li>
+    <li><a href="#trafego"><span>10</span>Tráfego pago e funis</a></li>
+    <li><a href="#cases"><span>11</span>Cases e prova de valor</a></li>
+    <li><a href="#cronograma"><span>12</span>Cronograma de 90 dias</a></li>
+    <li><a href="#metricas"><span>13</span>Métricas e visão de futuro</a></li>
+  </ol>
+</nav>
 
 <!-- HERO -->
 <section class="hero" id="top">
-  <div class="grain"></div>
   <div class="wrap">
     <div>
-      <div class="eyebrow hero-in">Plano Estratégico · Infoproduto</div>
+      <div class="eyebrow hi">Kelly Matusiak · Plano Estratégico Integrado</div>
       <h1>
-        <span class="ln"><span>Da autoridade</span></span>
-        <span class="ln"><span>técnica à <em>audiência</em></span></span>
-        <span class="ln"><span>que compra</span></span>
+        <span class="ln"><span>Arquitetura</span></span>
+        <span class="ln"><span>que faz negócios</span></span>
+        <span class="ln"><span><em>crescerem</em></span></span>
       </h1>
-      <p class="sub hero-in">Plano para construir do zero a audiência e a esteira de produtos digitais de uma arquiteta com grandes projetos no portfólio e nenhuma audiência ainda.</p>
-      <div class="meta hero-in"><span>Mega Social Media</span><span>Dezembro 2026</span></div>
+      <p class="sub hi">Posicionamento, ecossistema de produtos e construção de audiência do zero: do escritório autoral à Academy para arquitetos.</p>
+      <div class="meta hi">
+        <div>Por<b>Mega Social Media</b></div>
+        <div>Data<b>Dezembro 2026</b></div>
+      </div>
     </div>
-    <figure class="hero-photo hero-in">
-      <div class="frame"><img src="img/expert-1.jpg" alt="A expert" data-par="-8" width="559" height="669"></div>
-      <figcaption><span>A expert</span>Cases de grande porte. Audiência a construir.</figcaption>
-    </figure>
+    <div class="hero-photo hi">
+      <div class="photo"><img src="img/expert-1.jpg" alt="Kelly Matusiak" data-par="-7" width="559" height="669"></div>
+      <div class="hero-tag"><small>Kelly Matusiak</small>Arquiteta · Diretora criativa<br>· Empresária</div>
+    </div>
   </div>
   <div class="scroll-cue"></div>
 </section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Jacques Janine</span><span>ODARA</span><span>Mula Coffee</span><span>Expansão de franquias</span><span>Studio</span><span>Business</span><span>Academy</span><span>Método VENDER</span>
+    <span>Jacques Janine</span><span>ODARA</span><span>Mula Coffee</span><span>Expansão de franquias</span><span>Studio</span><span>Business</span><span>Academy</span><span>Método VENDER</span>
+  </div>
+</div>
 
 <!-- SUMÁRIO -->
 <section class="block">
   <div class="wrap">
     <div class="eyebrow rv">Visão geral</div>
     <h2 class="rv">Sumário</h2>
-    <div class="rule rv"></div>
     <div class="toc-grid">
       <ol class="toc rv">
-        <li><a href="#diagnostico"><span>01</span><span>Diagnóstico e ponto de partida</span><span>→</span></a></li>
-        <li><a href="#publico"><span>02</span><span>Público e mapa de dores</span><span>→</span></a></li>
-        <li><a href="#posicionamento"><span>03</span><span>Posicionamento e promessa</span><span>→</span></a></li>
-        <li><a href="#esteira"><span>04</span><span>Esteira de produtos</span><span>→</span></a></li>
-        <li><a href="#audiencia"><span>05</span><span>Construção de audiência</span><span>→</span></a></li>
-        <li><a href="#editorial"><span>06</span><span>Linha editorial</span><span>→</span></a></li>
-        <li><a href="#trafego"><span>07</span><span>Tráfego pago e funil</span><span>→</span></a></li>
-        <li><a href="#cronograma"><span>08</span><span>Cronograma de 90 dias</span><span>→</span></a></li>
-        <li><a href="#metricas"><span>09</span><span>Métricas e próximos passos</span><span>→</span></a></li>
+        <li><a href="#visao"><span>01</span><span>Visão e posicionamento</span><span>→</span></a></li>
+        <li><a href="#diagnostico"><span>02</span><span>Diagnóstico e ponto de partida</span><span>→</span></a></li>
+        <li><a href="#ecossistema"><span>03</span><span>Ecossistema de negócios</span><span>→</span></a></li>
+        <li><a href="#metodo"><span>04</span><span>Método VENDER</span><span>→</span></a></li>
+        <li><a href="#publicos"><span>05</span><span>Públicos e mapa de dores</span><span>→</span></a></li>
+        <li><a href="#escada"><span>06</span><span>Escada de produtos e serviços</span><span>→</span></a></li>
+        <li><a href="#metas"><span>07</span><span>Metas e modelo de receita</span><span>→</span></a></li>
+        <li><a href="#audiencia"><span>08</span><span>Construção de audiência</span><span>→</span></a></li>
+        <li><a href="#editorial"><span>09</span><span>Linha editorial e conteúdo</span><span>→</span></a></li>
+        <li><a href="#trafego"><span>10</span><span>Tráfego pago e funis</span><span>→</span></a></li>
+        <li><a href="#cases"><span>11</span><span>Cases e prova de valor</span><span>→</span></a></li>
+        <li><a href="#cronograma"><span>12</span><span>Cronograma de 90 dias</span><span>→</span></a></li>
+        <li><a href="#metricas"><span>13</span><span>Métricas e visão de futuro</span><span>→</span></a></li>
       </ol>
       <div class="thesis rv">
         <span class="q">“</span>
-        <h3>A tese em uma frase</h3>
-        <p>A expert não precisa de audiência para começar a vender. Precisa de <strong>prova</strong> (ela já tem, nos cases) e de <strong>distribuição</strong>, que vamos comprar com tráfego pago. A audiência se constrói com compradores, não com seguidores.</p>
+        <h3>A tese em duas frases</h3>
+        <p>A arquitetura começa antes do primeiro traço: Kelly não projeta espaços só para serem bonitos, projeta para <strong>fortalecer marcas e favorecer resultados comerciais</strong>.</p>
+        <p>Ela não precisa de audiência para começar a vender. Já tem <strong>prova</strong> (10 anos e cases de grandes marcas); falta <strong>distribuição</strong>, que vamos construir com rede de contatos, conteúdo e tráfego pago.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 01 DIAGNÓSTICO -->
-<section class="block" id="diagnostico" style="padding-top:40px">
-  <div class="wrap">
-    <div class="eyebrow rv">01 · Diagnóstico</div>
-    <h2 class="rv">Ponto de partida</h2>
-    <div class="rule rv"></div>
-    <p class="lead rv">Temos uma combinação rara no mercado de arquitetura: conhecimento profundo e cases de grande porte. O que falta é ser vista. O plano parte do ativo mais forte para o mais fraco.</p>
+<!-- 01 VISÃO -->
+<section class="block alt" id="visao">
+  <div class="wrap split">
+    <div class="side">
+      <div class="photo reveal-img"><img src="img/expert-2.jpg" alt="Kelly Matusiak" data-par="-8" width="557" height="724" loading="lazy"></div>
+      <div class="cap rv">Especialista, não influenciadora</div>
+    </div>
+    <div>
+      <div class="eyebrow rv">01 · Visão</div>
+      <h2 class="rv">Da arquiteta à especialista em <em>negócios</em></h2>
+      <p class="lead rv">Uma mudança de percepção, não uma ruptura com a trajetória do escritório. O cliente deixa de comprar desenho e passa a contratar inteligência comercial aplicada ao espaço.</p>
+      <div class="ba mt-m rv">
+        <div class="card rose">
+          <span class="tag">Antes</span>
+          <h3>Projeto comercial</h3>
+          <p>O cliente compra desenho, estética, especificações e entrega técnica. A comparação se concentra em preço e portfólio.</p>
+        </div>
+        <div class="arrow">→</div>
+        <div class="card accent">
+          <span class="tag">Depois</span>
+          <h3>Inteligência comercial aplicada ao espaço</h3>
+          <p>O cliente contrata estratégia, experiência de marca, arquitetura, viabilidade e visão de crescimento. O projeto vira parte de uma solução de negócio.</p>
+        </div>
+      </div>
+      <div class="declare rv">
+        <small>Declaração de posicionamento</small>
+        <p>Para marcas que querem vender mais, Kelly é a arquiteta que pensa o negócio antes do espaço. Para arquitetos que querem atuar no comercial, é a mentora que ensina o método por trás de projetos para grandes marcas.</p>
+      </div>
+      <h3 class="sub-h rv">Imagem desejada</h3>
+      <div class="g3">
+        <div class="card rv"><h5>Especialista, não influenciadora</h5><p>Repertório, raciocínio estratégico, experiência real e domínio técnico.</p></div>
+        <div class="card rv"><h5>Editorial e precisa</h5><p>Paleta neutra, tipografia elegante, projetos reais, bastidores e diagramas.</p></div>
+        <div class="card rv"><h5>Sem promessa fácil</h5><p>Evitar estética de infoproduto e números de venda que a arquitetura sozinha não garante.</p></div>
+      </div>
+      <p class="note rv">Imagem-alvo: empresária, diretora criativa, arquiteta e referência em arquitetura e negócios.</p>
+    </div>
+  </div>
+</section>
 
-    <div class="grid-2 mt-m">
-      <div class="card c-sage rv">
+<!-- 02 DIAGNÓSTICO -->
+<section class="block" id="diagnostico">
+  <div class="wrap">
+    <div class="eyebrow rv">02 · Diagnóstico</div>
+    <h2 class="rv">Ponto de partida</h2>
+    <div class="g2 mt-m">
+      <div class="card sage rv">
         <h3>Ativos</h3>
         <ul class="dots">
-          <li><strong>Cases de grande porte:</strong> prova concreta de que ela entrega o que a maioria do público ainda não alcançou.</li>
-          <li><strong>Conhecimento técnico e de negócio</strong> acumulado em projetos complexos.</li>
-          <li><strong>Credibilidade transferível:</strong> fornecedores, clientes e parceiros de obra que podem validar e indicar.</li>
-          <li><strong>Operação de tráfego</strong> já dominada pela agência.</li>
+          <li><strong>10 anos</strong> desenvolvendo projetos para marcas e negócios.</li>
+          <li><strong>Cases de grandes marcas</strong> (Jacques Janine, ODARA, Mula Coffee, expansão de franquias), prova que poucos concorrentes têm.</li>
+          <li><strong>Rede de empresários</strong> e clientes antigos para reativar.</li>
+          <li><strong>Visão de negócio</strong> que vai além do projeto técnico.</li>
+          <li><strong>Operação de tráfego</strong> e funil já dominada pela agência.</li>
         </ul>
       </div>
-      <div class="card c-rose rv">
+      <div class="card rose rv">
         <h3>Lacunas</h3>
         <ul class="dots">
-          <li><strong>Zero audiência:</strong> não há base para um lançamento clássico.</li>
+          <li><strong>Zero audiência:</strong> não há base para lançamento clássico.</li>
           <li><strong>Sem lista</strong> de e-mail ou WhatsApp e sem histórico de pixel.</li>
-          <li><strong>Marca pessoal</strong> ainda não posicionada para o público arquiteto.</li>
-          <li><strong>Oferta não validada:</strong> não sabemos qual dor puxa mais demanda.</li>
+          <li><strong>Marca pessoal</strong> não posicionada como "arquitetura e negócios".</li>
+          <li><strong>Ofertas não validadas</strong>, tanto as de serviço quanto as da Academy.</li>
+          <li><strong>Cases sem indicadores</strong> de resultado documentados.</li>
         </ul>
       </div>
     </div>
-
-    <h3 class="sub-h rv">Consequências para a estratégia</h3>
+    <h3 class="sub-h rv">Decisões que saem do diagnóstico</h3>
     <table class="tbl rv">
-      <thead><tr><th style="width:38%">Decisão</th><th>Por quê</th></tr></thead>
+      <thead><tr><th style="width:36%">Decisão</th><th>Por quê</th></tr></thead>
       <tbody>
-        <tr><td>Modelo perpétuo antes de lançamento</td><td data-l="Por quê">Lançamento depende de base aquecida. O perpétuo com low ticket gera caixa, pixel e lista desde o dia 1.</td></tr>
-        <tr><td>Validar a dor antes de gravar</td><td data-l="Por quê">Testes de criativo com ângulos diferentes mostram em semanas o que o mercado compra, antes de produzir o curso.</td></tr>
-        <tr><td>Cases como conteúdo central</td><td data-l="Por quê">É a diferenciação que nenhum concorrente sem obra grande consegue copiar.</td></tr>
-        <tr><td>High ticket cedo</td><td data-l="Por quê">Com pouca audiência, poucas vendas de mentoria pagam a operação e financiam o tráfego.</td></tr>
+        <tr><td>Caixa primeiro, pela rede de contatos</td><td data-l="Por quê">Consultorias e diagnósticos pagos geram receita em 30 dias sem depender do Instagram.</td></tr>
+        <tr><td>Perpétuo antes de lançamento na Academy</td><td data-l="Por quê">O low ticket com tráfego gera caixa, pixel e lista desde o início; o lançamento vem quando houver base.</td></tr>
+        <tr><td>Validar antes de produzir</td><td data-l="Por quê">Masterclass e turma piloto antes de gravar a formação completa ou contratar plataforma.</td></tr>
+        <tr><td>Cases como conteúdo central</td><td data-l="Por quê">É a diferenciação que concorrentes sem grandes marcas não conseguem copiar.</td></tr>
+        <tr><td>Um perfil, uma voz</td><td data-l="Por quê">Um perfil profissional central, com Kelly como rosto, falando com os três públicos.</td></tr>
       </tbody>
     </table>
   </div>
 </section>
 
-<!-- 02 DIVIDER -->
-<section class="chapter" id="publico">
+<!-- 03 ECOSSISTEMA -->
+<section class="chapter" id="ecossistema">
+  <span class="num">03</span>
   <div class="wrap">
-    <span class="num rv">02</span>
-    <h2 class="rv">Público e mapa de dores</h2>
-    <p class="rv">Quem compra, o que tira o sono dessa pessoa e onde a expert tem mais autoridade para resolver.</p>
+    <div class="eyebrow rv">Capítulo 03</div>
+    <h2 class="rv">Uma marca. Três unidades de <em>negócio.</em></h2>
+    <p class="rv">A mesma autoridade, com ofertas e jornadas de contratação distintas. Cada frente amplia a relevância das demais.</p>
   </div>
 </section>
 
-<section class="block">
+<section class="block t">
   <div class="wrap">
-    <div class="eyebrow rv">02 · Público</div>
-    <h2 class="rv">Os três avatares</h2>
-    <div class="rule rv"></div>
-    <p class="lead rv">O nicho tem perfis com dores, poder de compra e tickets muito diferentes. A esteira precisa falar com cada um no momento certo.</p>
-
-    <div class="grid-3 mt-m">
-      <div class="card c-rose rv">
-        <span class="tag">Entrada</span>
-        <h3>O recém-formado</h3>
-        <p>0 a 3 anos de formado, em escritório ou autônomo, com pouco ou nenhum cliente próprio.</p>
-        <p><strong>Quer:</strong> o primeiro cliente, confiança para cobrar, portfólio.</p>
-        <p><strong>Compra:</strong> low ticket e curso.</p>
-        <blockquote class="quote">"Não sei nem quanto cobrar, então cobro o que o cliente aceita."</blockquote>
-      </div>
-      <div class="card c-beige rv">
-        <span class="tag">Núcleo</span>
-        <h3>O autônomo estagnado</h3>
-        <p>Escritório pequeno, vive de indicação, faz muito projeto residencial de ticket baixo.</p>
-        <p><strong>Quer:</strong> previsibilidade, cobrar mais, parar de ceder desconto.</p>
-        <p><strong>Compra:</strong> curso e mentoria em grupo.</p>
-        <blockquote class="quote">"Trabalho muito, fecho bastante e o dinheiro não aparece."</blockquote>
-      </div>
-      <div class="card c-sage rv">
-        <span class="tag">Premium</span>
-        <h3>O escritório em escala</h3>
-        <p>Já fatura bem, tem equipe pequena e quer projetos maiores, corporativo ou alto padrão.</p>
-        <p><strong>Quer:</strong> fechar contratos grandes, processo, gestão de obra complexa.</p>
-        <p><strong>Compra:</strong> mentoria individual.</p>
-        <blockquote class="quote">"Sei projetar. Não sei como chegar no cliente que paga R$200 mil."</blockquote>
-      </div>
-    </div>
-    <p class="note rv">Recomendação: o avatar núcleo (autônomo estagnado) é o alvo principal da comunicação. Ele tem dor aguda, renda para investir e é quem mais se identifica com a trajetória da expert.</p>
-  </div>
-</section>
-<style>.quote{margin-top:18px;border-left:2px solid var(--accent-soft);padding-left:16px;font-family:var(--serif);font-style:italic;color:var(--ink-2);font-size:17px;line-height:1.55}</style>
-
-<section class="block tight">
-  <div class="wrap">
-    <div class="eyebrow rv">02 · Mapa de dores</div>
-    <h2 class="rv">Dores de negócio</h2>
-    <div class="rule rv"></div>
-    <p class="lead rv">São as dores que mais vendem, porque estão ligadas diretamente a dinheiro. Intensidade e autoridade da expert estimadas para orientar a priorização; os testes de anúncio vão confirmar.</p>
-
-    <table class="tbl mt-m rv">
-      <thead><tr><th style="width:22%">Dor</th><th>Como aparece no dia a dia</th><th style="width:130px">Intensidade</th><th style="width:130px">Autoridade</th></tr></thead>
-      <tbody>
-        <tr><td>Não sabe precificar</td><td data-l="Como aparece">Cobra por m² sem critério, ignora a tabela do CAU, descobre no fim que trabalhou de graça.</td><td data-l="Intensidade"><span class="rate" data-v="5"></span></td><td data-l="Autoridade"><span class="rate" data-v="5"></span></td></tr>
-        <tr><td>Não sabe vender</td><td data-l="Como aparece">Trava na hora de apresentar honorários, envia orçamento por WhatsApp e some, cede desconto.</td><td data-l="Intensidade"><span class="rate" data-v="5"></span></td><td data-l="Autoridade"><span class="rate" data-v="5"></span></td></tr>
-        <tr><td>Depende de indicação</td><td data-l="Como aparece">Meses bons e meses vazios, sem processo previsível de captação.</td><td data-l="Intensidade"><span class="rate" data-v="5"></span></td><td data-l="Autoridade"><span class="rate" data-v="3"></span></td></tr>
-        <tr><td>Não fecha alto padrão</td><td data-l="Como aparece">Preso a clientes pequenos que negociam tudo; não sabe se posicionar para obra grande.</td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td><td data-l="Autoridade"><span class="rate" data-v="5"></span></td></tr>
-        <tr><td>Alteração sem fim</td><td data-l="Como aparece">Escopo vago e contrato fraco geram a 15ª revisão sem cobrança extra.</td><td data-l="Intensidade"><span class="rate" data-v="5"></span></td><td data-l="Autoridade"><span class="rate" data-v="5"></span></td></tr>
-        <tr><td>Concorrência desleal</td><td data-l="Como aparece">Loja de planejados com "projeto grátis", designer de interiores, arquiteto de Instagram barato.</td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td><td data-l="Autoridade"><span class="rate" data-v="3"></span></td></tr>
-        <tr><td>Dependência da RT</td><td data-l="Como aparece">Renda presa à reserva técnica, desconforto ético e honorário subvalorizado.</td><td data-l="Intensidade"><span class="rate" data-v="3"></span></td><td data-l="Autoridade"><span class="rate" data-v="3"></span></td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="block tight">
-  <div class="wrap">
-    <div class="eyebrow rv">02 · Mapa de dores</div>
-    <h2 class="rv">Dores de operação e carreira</h2>
-    <div class="rule rv"></div>
-    <div class="grid-2">
-      <div class="rv">
-        <h3>Operação</h3>
-        <table class="tbl">
-          <thead><tr><th>Dor</th><th style="width:120px">Intens.</th></tr></thead>
-          <tbody>
-            <tr><td><span style="font-weight:600">Gestão de obra:</span> <span style="font-weight:400;color:var(--ink-2)">atrasos, conflito com empreiteiro e fornecedor, cliente culpando o arquiteto.</span></td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td></tr>
-            <tr><td><span style="font-weight:600">Compatibilização</span> <span style="font-weight:400;color:var(--ink-2)">de complementares; erro de projeto que vira custo na obra.</span></td><td data-l="Intensidade"><span class="rate" data-v="3"></span></td></tr>
-            <tr><td><span style="font-weight:600">Aprovação legal</span> <span style="font-weight:400;color:var(--ink-2)">em prefeitura e condomínio, legislação confusa.</span></td><td data-l="Intensidade"><span class="rate" data-v="3"></span></td></tr>
-            <tr><td><span style="font-weight:600">Escritório desorganizado:</span> <span style="font-weight:400;color:var(--ink-2)">prazos estourados, sem processo, sem equipe.</span></td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="rv">
-        <h3>Carreira</h3>
-        <table class="tbl">
-          <thead><tr><th>Dor</th><th style="width:120px">Intens.</th></tr></thead>
-          <tbody>
-            <tr><td><span style="font-weight:600">Sem portfólio</span> <span style="font-weight:400;color:var(--ink-2)">e sem confiança para cobrar no início.</span></td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td></tr>
-            <tr><td><span style="font-weight:600">Preso no CLT</span> <span style="font-weight:400;color:var(--ink-2)">mal remunerado, quer abrir o próprio escritório.</span></td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td></tr>
-            <tr><td><span style="font-weight:600">Ferramentas:</span> <span style="font-weight:400;color:var(--ink-2)">quer migrar para BIM/Revit e render.</span></td><td data-l="Intensidade"><span class="rate" data-v="3"></span></td></tr>
-            <tr><td><span style="font-weight:600">Síndrome do impostor</span> <span style="font-weight:400;color:var(--ink-2)">diante de clientes de alto poder aquisitivo.</span></td><td data-l="Intensidade"><span class="rate" data-v="3"></span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="dark mt-l rv">
-      <h3>Onde está o ouro</h3>
-      <p>O cruzamento de <strong>alta intensidade</strong> com <strong>alta autoridade da expert</strong> aponta para quatro dores: precificação, venda de projeto, fechamento de alto padrão e controle de escopo. Elas formam um único problema: <strong>o arquiteto entrega valor de projeto grande e cobra como projeto pequeno.</strong> É esse problema que a esteira resolve.</p>
-    </div>
-    <p class="note rv">Ferramentas (Revit, render) têm demanda, mas o mercado está saturado de cursos técnicos baratos e não usa a principal vantagem da expert. Fica fora da esteira principal.</p>
-  </div>
-</section>
-
-<!-- 03 POSICIONAMENTO -->
-<section class="block" id="posicionamento" style="background:#f6efe8">
-  <div class="wrap">
-    <div class="pos-grid">
-      <div class="ph-wrap">
-        <div class="ph reveal-img"><img src="img/expert-2.jpg" alt="A expert" data-par="-10" width="557" height="724" loading="lazy"></div>
-        <div class="ph-cap rv">Bastidor real · Direta · Elegante</div>
-      </div>
-      <div>
-        <div class="eyebrow rv">03 · Posicionamento</div>
-        <h2 class="rv">Posicionamento e promessa</h2>
-        <div class="rule rv"></div>
-        <p class="lead rv">Ela não é "mais uma arquiteta ensinando arquitetura". É a arquiteta que já fechou e entregou projetos grandes e mostra os bastidores do negócio por trás deles.</p>
-
-        <div class="declare mt-m rv">
-          <h4>Declaração de posicionamento</h4>
-          <p>Para arquitetos que entregam muito e cobram pouco, ela é a mentora que ensina a precificar, vender e conduzir projetos de alto valor, com o método que usou nos próprios projetos de grande porte.</p>
-        </div>
-
-        <h3 class="sub-h rv" style="margin-top:48px">Promessa central (rascunhos para teste)</h3>
-        <ul class="promise">
-          <li class="rv">Pare de cobrar por m² e comece a cobrar pelo valor que seu projeto entrega.”</li>
-          <li class="rv">O método que usei para fechar projetos de R$[X], aplicado ao seu escritório.”</li>
-          <li class="rv">De projeto pequeno a contrato grande: como arquitetos se posicionam para o alto padrão.”</li>
+    <div class="eyebrow rv">03 · Ecossistema</div>
+    <h2 class="rv wide">Studio, Business e Academy</h2>
+    <div class="g3 mt-m">
+      <div class="card beige rv">
+        <span class="tag pill">01 · Studio</span>
+        <h3>Arquitetura estratégica</h3>
+        <p><strong>Para:</strong> marcas existentes, redes, franquias, restaurantes, clínicas e varejo premium.</p>
+        <ul class="dots">
+          <li><strong>Diagnosticar:</strong> análise de ponto, jornada, operação e viabilidade</li>
+          <li><strong>Projetar:</strong> lojas-conceito, fachada, iluminação, layout, experiência sensorial</li>
+          <li><strong>Expandir:</strong> manuais de arquitetura, implantação de unidades, direção criativa recorrente</li>
         </ul>
-        <p class="note rv">Os valores dos cases entram como prova real; nunca usar número inventado ou arredondado para cima.</p>
+      </div>
+      <div class="card rose rv">
+        <span class="tag pill">02 · Business</span>
+        <h3>Criação de negócios</h3>
+        <p><strong>Para:</strong> empreendedores e investidores que partem do zero.</p>
+        <ul class="dots">
+          <li>Mercado e viabilidade</li>
+          <li>Estratégia de marca e naming</li>
+          <li>Experiência (embalagem, cardápio, atendimento)</li>
+          <li>Arquitetura do ponto</li>
+          <li>Lançamento e crescimento</li>
+        </ul>
+        <p class="note">Ex.: um chef chega com a ideia de vender yakisoba e a empresa coordena a marca e a operação.</p>
+      </div>
+      <div class="card accent rv">
+        <span class="tag pill">03 · Academy</span>
+        <h3>Formação profissional</h3>
+        <p><strong>Para:</strong> arquitetos e designers que querem atuar com projetos comerciais de forma estratégica.</p>
+        <ul class="dots">
+          <li><strong>Entrada:</strong> kit, checklists e masterclass</li>
+          <li><strong>Formação:</strong> curso com o Método VENDER</li>
+          <li><strong>Premium:</strong> mentoria em grupo e individual</li>
+        </ul>
+        <p class="note">É a frente que precisa de audiência e tráfego; o foco deste plano.</p>
+      </div>
+    </div>
+    <h3 class="sub-h rv">Um ecossistema que se retroalimenta</h3>
+    <div class="flow rv">
+      <div class="n">Projetos</div><div class="a">→</div>
+      <div class="n">Cases</div><div class="a">→</div>
+      <div class="n">Conteúdo</div><div class="a">→</div>
+      <div class="n">Autoridade</div><div class="a">→</div>
+      <div class="n">Clientes e alunos</div>
+    </div>
+    <p class="lead rv" style="font-size:17px">Novos projetos geram aprendizados, provas e oportunidades. A Academy transforma essa experiência em escala; o Studio e o Business transformam a audiência em contratos de alto valor.</p>
+    <p class="note rv">Nomes conceituais. Validar disponibilidade e manter uma estrutura jurídica única na fase inicial.</p>
+  </div>
+</section>
 
-        <h3 class="sub-h rv" style="margin-top:48px">Inimigo comum</h3>
-        <p class="rv">A cultura do "projeto barato": cobrar por m², dar desconto para fechar, aceitar revisão infinita, competir com loja de planejados. O conteúdo combate isso diretamente, o que gera identificação e debate.</p>
+<!-- 04 VENDER -->
+<section class="block alt" id="metodo">
+  <div class="wrap">
+    <div class="eyebrow rv">04 · Propriedade intelectual</div>
+    <h2 class="rv wide">Método <em>VENDER</em></h2>
+    <p class="lead rv">Uma metodologia autoral que organiza a entrega dos projetos, comunica valor ao cliente e vira a espinha da formação da Academy.</p>
+    <div class="vender mt-m rv">
+      <div class="vl"><small>01</small><span class="L">V</span><h4>Visão de negócio</h4><p>Modelo comercial, produto, público, concorrência, ticket e objetivos.</p></div>
+      <div class="vl"><small>02</small><span class="L">E</span><h4>Essência da marca</h4><p>Identidade, posicionamento, diferenciação e percepção de valor.</p></div>
+      <div class="vl"><small>03</small><span class="L">N</span><h4>Neuroarquitetura e experiência</h4><p>Comportamento, luz, cores, aromas, acústica e conforto.</p></div>
+      <div class="vl"><small>04</small><span class="L">D</span><h4>Design estratégico</h4><p>Layout, jornada, exposição, fluxos e decisões comerciais.</p></div>
+      <div class="vl"><small>05</small><span class="L">E</span><h4>Engenharia e execução</h4><p>Viabilidade, normas, acessibilidade, segurança, operação e orçamento.</p></div>
+      <div class="vl"><small>06</small><span class="L">R</span><h4>Resultados e replicabilidade</h4><p>Indicadores, avaliação pós-ocupação, padronização e expansão.</p></div>
+    </div>
+    <h3 class="sub-h rv">Quatro lentes para cada decisão</h3>
+    <table class="tbl rv">
+      <thead><tr><th style="width:30%">Lente</th><th>Pergunta</th></tr></thead>
+      <tbody>
+        <tr><td>A marca</td><td data-l="Pergunta">O que a empresa precisa vender, comunicar e representar?</td></tr>
+        <tr><td>O consumidor</td><td data-l="Pergunta">O que ele precisa sentir, perceber, experimentar e conseguir fazer?</td></tr>
+        <tr><td>A operação</td><td data-l="Pergunta">Como o espaço melhora fluxos, eficiência e reduz desperdícios?</td></tr>
+        <tr><td>A viabilidade técnica</td><td data-l="Pergunta">Como garantir segurança, conformidade, acessibilidade e execução?</td></tr>
+      </tbody>
+    </table>
+    <div class="panel mt-m rv">
+      <p><strong>Experiência, ciência e responsabilidade.</strong> Construir autoridade sem promessas simplistas de neurociência: investigar hipóteses e testar resultados, e não prometer aumento percentual de vendas sem evidência. A arquitetura é um dos fatores do desempenho comercial.</p>
+    </div>
+    <p class="note rv">Nome de trabalho: pesquisar disponibilidade e registro no INPI antes do uso comercial.</p>
+  </div>
+</section>
 
-        <h3 class="sub-h rv" style="margin-top:48px">Tom de voz</h3>
-        <div class="grid-3">
-          <div class="card c-sage rv"><h4 style="font-family:var(--sans);font-weight:600;font-size:16px">Bastidor real</h4><p>Mostra números, propostas e erros dos próprios projetos.</p></div>
-          <div class="card c-rose rv"><h4 style="font-family:var(--sans);font-weight:600;font-size:16px">Direta e prática</h4><p>Sem teoria vaga; cada conteúdo entrega uma aplicação.</p></div>
-          <div class="card c-beige rv"><h4 style="font-family:var(--sans);font-weight:600;font-size:16px">Elegante</h4><p>Estética alinhada ao alto padrão que ela ensina a vender.</p></div>
-        </div>
+<!-- 05 PÚBLICOS -->
+<section class="chapter" id="publicos">
+  <span class="num">05</span>
+  <div class="wrap">
+    <div class="eyebrow rv">Capítulo 05</div>
+    <h2 class="rv">Públicos e mapa de <em>dores</em></h2>
+    <p class="rv">Dois mercados com a mesma autoridade: empresários que contratam o Studio e o Business, e arquitetos que compram da Academy.</p>
+  </div>
+</section>
+
+<section class="block t">
+  <div class="wrap">
+    <div class="eyebrow rv">05 · Públicos</div>
+    <h2 class="rv wide">Quem compra o quê</h2>
+    <div class="g2 mt-m">
+      <div class="card beige rv">
+        <span class="tag pill">Studio e Business</span>
+        <h3>O empresário</h3>
+        <p>Dono de marca, rede, franquia, restaurante, clínica ou varejo premium, ou empreendedor e investidor criando um negócio.</p>
+        <p><strong>Quer:</strong> um espaço que venda, expanda com padrão e sustente preço premium.</p>
+        <blockquote class="quote">"Minha loja é bonita. Mas ela vende?"</blockquote>
+      </div>
+      <div class="card accent rv">
+        <span class="tag pill">Academy</span>
+        <h3>O arquiteto e designer</h3>
+        <p>Profissional que quer atuar no comercial ou cobrar e se posicionar melhor.</p>
+        <p><strong>Quer:</strong> método, repertório técnico, segurança para cobrar e apresentar para empresário.</p>
+        <blockquote class="quote">"A faculdade não me ensinou a projetar para vender."</blockquote>
+      </div>
+    </div>
+    <h3 class="sub-h rv">Avatares da Academy</h3>
+    <div class="g3">
+      <div class="card rose rv"><span class="tag">Entrada</span><h3>O recém-formado</h3><p>0 a 3 anos de formado, sem clientes próprios. Quer o primeiro projeto comercial e confiança para cobrar.</p><p><strong>Compra:</strong> kit e masterclass.</p></div>
+      <div class="card beige rv"><span class="tag">Núcleo</span><h3>O residencial que quer migrar</h3><p>Vive de indicação e de projetos residenciais de ticket baixo. Vê no comercial projetos maiores e recorrência.</p><p><strong>Compra:</strong> formação e mentoria em grupo.</p></div>
+      <div class="card sage rv"><span class="tag">Premium</span><h3>O escritório em escala</h3><p>Já fatura bem e quer marcas, redes e franquias como clientes, com processo e equipe.</p><p><strong>Compra:</strong> mentoria individual.</p></div>
+    </div>
+    <p class="note rv">Foco da comunicação da Academy: o avatar núcleo. Tem dor aguda, renda para investir e mais se identifica com a trajetória da Kelly.</p>
+
+    <h3 class="sub-h rv">Dores do arquiteto</h3>
+    <p class="rv" style="margin-bottom:18px">Intensidade e autoridade da Kelly estimadas para priorizar; os testes de anúncio confirmam.</p>
+    <table class="tbl rv">
+      <thead><tr><th style="width:21%">Dor</th><th>Como aparece no dia a dia</th><th style="width:120px">Intensidade</th><th style="width:120px">Autoridade</th></tr></thead>
+      <tbody>
+        <tr><td>Não sabe precificar</td><td data-l="Como aparece">Cobra por m² sem critério e descobre no fim que trabalhou de graça.</td><td data-l="Intensidade"><span class="rate" data-v="5"></span></td><td data-l="Autoridade"><span class="rate" data-v="4"></span></td></tr>
+        <tr><td>Não sabe vender para empresário</td><td data-l="Como aparece">Apresenta estética quando o cliente quer ouvir sobre venda, ticket e operação.</td><td data-l="Intensidade"><span class="rate" data-v="5"></span></td><td data-l="Autoridade"><span class="rate" data-v="5"></span></td></tr>
+        <tr><td>Não domina o comercial</td><td data-l="Como aparece">Layout, jornada, exposição, iluminação de produto: a faculdade não ensinou.</td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td><td data-l="Autoridade"><span class="rate" data-v="5"></span></td></tr>
+        <tr><td>Insegurança com legislação</td><td data-l="Como aparece">Bombeiros, vigilância sanitária, acessibilidade e licenciamento travam o projeto comercial.</td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td><td data-l="Autoridade"><span class="rate" data-v="5"></span></td></tr>
+        <tr><td>Não fecha marcas grandes</td><td data-l="Como aparece">Preso a clientes pequenos que negociam tudo; não sabe como chegar em redes e franquias.</td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td><td data-l="Autoridade"><span class="rate" data-v="5"></span></td></tr>
+        <tr><td>Depende de indicação</td><td data-l="Como aparece">Meses bons e meses vazios, sem processo previsível de captação.</td><td data-l="Intensidade"><span class="rate" data-v="5"></span></td><td data-l="Autoridade"><span class="rate" data-v="3"></span></td></tr>
+        <tr><td>Alteração sem fim</td><td data-l="Como aparece">Escopo vago e contrato fraco geram revisões que ninguém paga.</td><td data-l="Intensidade"><span class="rate" data-v="5"></span></td><td data-l="Autoridade"><span class="rate" data-v="4"></span></td></tr>
+        <tr><td>Concorrência desleal</td><td data-l="Como aparece">"Projeto grátis" de loja de planejados, decorador e arquiteto de Instagram barato.</td><td data-l="Intensidade"><span class="rate" data-v="4"></span></td><td data-l="Autoridade"><span class="rate" data-v="3"></span></td></tr>
+      </tbody>
+    </table>
+    <div class="panel mt-m rv">
+      <span class="tag">Onde está o ouro</span>
+      <p>O cruzamento de alta dor com alta autoridade aponta para um único problema: <strong>o arquiteto projeta pela estética e cobra como decorador, quando o empresário quer comprar resultado de negócio.</strong> O Método VENDER resolve exatamente isso, e é o que a Academy vende.</p>
+    </div>
+
+    <h3 class="sub-h rv">Dores do empresário</h3>
+    <p class="rv" style="margin-bottom:18px">Alimentam o conteúdo de alcance e as ofertas do Studio e do Business.</p>
+    <table class="tbl rv">
+      <thead><tr><th style="width:26%">Dor</th><th>Como aparece</th><th style="width:22%">Oferta</th></tr></thead>
+      <tbody>
+        <tr><td>Loja bonita que não vende</td><td data-l="Como aparece">Investiu em projeto e o espaço não converte, não sustenta ticket nem preço premium.</td><td class="price" data-l="Oferta">Diagnóstico comercial</td></tr>
+        <tr><td>Ponto alugado sem análise</td><td data-l="Como aparece">Contrato assinado antes de saber se o imóvel serve à operação e à legislação.</td><td class="price" data-l="Oferta">Viabilidade de ponto</td></tr>
+        <tr><td>Expansão sem padrão</td><td data-l="Como aparece">Cada unidade da rede fica diferente e a experiência de marca se perde.</td><td class="price" data-l="Oferta">Manual de franquias</td></tr>
+        <tr><td>Operação travada pelo espaço</td><td data-l="Como aparece">Fluxo de funcionários ruim, gargalos no atendimento, desperdício.</td><td class="price" data-l="Oferta">Projeto comercial</td></tr>
+        <tr><td>Ideia sem estrutura</td><td data-l="Como aparece">Tem o produto (ou o capital), mas não a marca, a experiência nem o ponto.</td><td class="price" data-l="Oferta">Business</td></tr>
+        <tr><td>Marca sem diferenciação física</td><td data-l="Como aparece">Identidade visual existe, mas a experiência na loja não traduz a marca.</td><td class="price" data-l="Oferta">Loja-conceito</td></tr>
+      </tbody>
+    </table>
+    <div class="g2 mt-m">
+      <div class="card rose rv">
+        <h3>Frases do empresário</h3>
+        <blockquote class="quote">"Gastei com arquiteto e o faturamento não mudou."</blockquote>
+        <blockquote class="quote">"Cada franquia parece uma loja diferente."</blockquote>
+        <blockquote class="quote">"Quero abrir um negócio e não sei por onde começar."</blockquote>
+      </div>
+      <div class="card sage rv">
+        <h3>Inimigo comum</h3>
+        <p>A cultura da arquitetura comercial tratada como decoração: espaços bonitos que não conversam com a operação, a marca nem o caixa. O conteúdo combate isso diretamente, para os dois públicos.</p>
       </div>
     </div>
   </div>
 </section>
-<style>.promise li::before{content:"“"}</style>
 
-<!-- 04 DIVIDER -->
-<section class="chapter" id="esteira">
+<!-- 06 ESCADA -->
+<section class="chapter" id="escada">
+  <span class="num">06</span>
   <div class="wrap">
-    <span class="num rv">04</span>
-    <h2 class="rv">Esteira de produtos</h2>
-    <p class="rv">Cinco degraus que transformam um desconhecido em cliente de mentoria, financiando a aquisição a cada etapa.</p>
+    <div class="eyebrow rv">Capítulo 06</div>
+    <h2 class="rv">Escada de produtos e <em>serviços</em></h2>
+    <p class="rv">Serviços de alto valor para empresários e uma esteira digital para arquitetos que financia a própria aquisição.</p>
   </div>
 </section>
 
-<section class="block">
+<section class="block t">
   <div class="wrap">
-    <div class="eyebrow rv">04 · Esteira</div>
-    <h2 class="rv">A escada de valor</h2>
-    <div class="rule rv"></div>
-    <div class="stairs" id="stairs">
-      <div class="step s1"><small>Isca</small><b>Conteúdo e material gratuito</b><em>R$0</em></div>
-      <div class="step s2"><small>Entrada</small><b>Kit do Arquiteto Lucrativo</b><em>R$27–97</em></div>
-      <div class="step s3"><small>Aquecimento</small><b>Workshop Alto Padrão</b><em>R$47–197</em></div>
-      <div class="step s4"><small>Principal</small><b>Escritório Lucrativo</b><em>R$497–1.497</em></div>
+    <div class="eyebrow rv">06 · Modelo de negócio</div>
+    <h2 class="rv wide">Portfólio completo</h2>
+    <div class="g2 mt-m" style="gap:48px">
+      <div class="rv">
+        <h3>Studio e Business · serviços</h3>
+        <table class="tbl">
+          <thead><tr><th>Serviço</th><th class="r">Investimento</th></tr></thead>
+          <tbody>
+            <tr><td>Consultoria estratégica online</td><td class="r price" data-l="Investimento">R$ 1,5–3 mil</td></tr>
+            <tr><td>Diagnóstico comercial</td><td class="r price" data-l="Investimento">R$ 3,5–8 mil</td></tr>
+            <tr><td>Viabilidade de ponto comercial</td><td class="r price" data-l="Investimento">R$ 5–15 mil</td></tr>
+            <tr><td>Projeto de arquitetura comercial</td><td class="r price" data-l="Investimento">R$ 20–100 mil+</td></tr>
+            <tr><td>Loja-conceito</td><td class="r price" data-l="Investimento">R$ 40–150 mil+</td></tr>
+            <tr><td>Criação de marca e negócio</td><td class="r price" data-l="Investimento">R$ 60–200 mil+</td></tr>
+            <tr><td>Manual para franquias</td><td class="r price" data-l="Investimento">R$ 30–100 mil+</td></tr>
+            <tr><td>Direção criativa mensal</td><td class="r price" data-l="Investimento">R$ 5–20 mil/mês</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="rv">
+        <h3>Academy · esteira digital</h3>
+        <table class="tbl">
+          <thead><tr><th>Produto</th><th class="r">Investimento</th></tr></thead>
+          <tbody>
+            <tr><td>Conteúdo e isca gratuita</td><td class="r price" data-l="Investimento">R$ 0</td></tr>
+            <tr><td>Kit Arquitetura Comercial</td><td class="r price" data-l="Investimento">R$ 47–97</td></tr>
+            <tr><td>Masterclass paga</td><td class="r price" data-l="Investimento">R$ 97–197</td></tr>
+            <tr><td>Formação em arquitetura comercial</td><td class="r price" data-l="Investimento">R$ 997–2.497</td></tr>
+            <tr><td>Mentoria em grupo</td><td class="r price" data-l="Investimento">R$ 3–6 mil</td></tr>
+            <tr><td>Mentoria individual</td><td class="r price" data-l="Investimento">R$ 8–15 mil</td></tr>
+          </tbody>
+        </table>
+        <p class="note">O kit fica abaixo da faixa original (R$ 97–297) para funcionar como produto de entrada pago com tráfego. A versão com checklists técnicos completos pode ser o upsell.</p>
+      </div>
+    </div>
+    <p class="note rv">Faixas hipotéticas, não pesquisa de mercado. Validar conforme escopo, custos, equipe e responsabilidade técnica, e especificar entregáveis e exclusões em cada proposta.</p>
+  </div>
+</section>
+
+<section class="block t">
+  <div class="wrap">
+    <div class="eyebrow rv">06 · Academy</div>
+    <h2 class="rv wide">A escada de valor da <em>Academy</em></h2>
+    <div class="stairs mt-m" id="stairs">
+      <div class="step s1"><small>Isca</small><b>Conteúdo e checklist gratuito</b><em>R$0</em></div>
+      <div class="step s2"><small>Entrada</small><b>Kit Arquitetura Comercial</b><em>R$47–97</em></div>
+      <div class="step s3"><small>Aquecimento</small><b>Masterclass paga</b><em>R$97–197</em></div>
+      <div class="step s4"><small>Principal</small><b>Formação VENDER</b><em>R$997–2.497</em></div>
       <div class="step s5"><small>Premium</small><b>Mentoria</b><em>R$3k–15k</em></div>
     </div>
-    <p class="note rv">Nomes provisórios. Os tickets são faixas de referência a definir com os testes e a oferta final.</p>
-
+    <div class="stairs-base"></div>
     <table class="tbl mt-m rv">
-      <thead><tr><th style="width:22%">Degrau</th><th>Papel na estratégia</th><th style="width:20%">Quando lançar</th></tr></thead>
+      <thead><tr><th style="width:22%">Degrau</th><th>Papel na estratégia</th><th style="width:16%">Quando</th></tr></thead>
       <tbody>
         <tr><td>Isca gratuita</td><td data-l="Papel">Capta leads e alimenta o remarketing.</td><td data-l="Quando">Mês 1</td></tr>
-        <tr><td>Kit (low ticket)</td><td data-l="Papel">Paga o tráfego, gera lista de compradores e dados de pixel.</td><td data-l="Quando">Mês 1–2</td></tr>
-        <tr><td>Workshop</td><td data-l="Papel">Order bump ou upsell do kit; aquece para o curso e a mentoria.</td><td data-l="Quando">Mês 2</td></tr>
-        <tr><td>Curso principal</td><td data-l="Papel">Margem e escala; gravado depois da validação.</td><td data-l="Quando">Mês 3–4</td></tr>
-        <tr><td>Mentoria</td><td data-l="Papel">Caixa imediato com poucas vendas, via aplicação e call.</td><td data-l="Quando">Mês 1 (beta)</td></tr>
+        <tr><td>Kit</td><td data-l="Papel">Paga o tráfego e gera lista de compradores e dados de pixel.</td><td data-l="Quando">Mês 1–2</td></tr>
+        <tr><td>Masterclass</td><td data-l="Papel">Upsell do kit e evento ao vivo de validação; vende a turma piloto.</td><td data-l="Quando">Mês 2</td></tr>
+        <tr><td>Mentoria (piloto)</td><td data-l="Papel">Caixa com poucas vendas, depoimentos e conteúdo para a formação.</td><td data-l="Quando">Mês 2</td></tr>
+        <tr><td>Formação</td><td data-l="Papel">Gravada a partir das dúvidas reais das primeiras turmas.</td><td data-l="Quando">Mês 3–4</td></tr>
+      </tbody>
+    </table>
+    <p class="note rv">Nomes provisórios. Começar com masterclass e turma piloto; validar a demanda antes de investir em uma plataforma completa.</p>
+  </div>
+</section>
+
+<section class="block t">
+  <div class="wrap">
+    <div class="eyebrow rv">06 · Academy em detalhe</div>
+    <h2 class="rv wide">Entrada e aquecimento</h2>
+    <div class="g2 mt-m">
+      <div class="card rose rv">
+        <span class="tag pill">Kit · R$47–97</span>
+        <h3>Kit Arquitetura Comercial</h3>
+        <p><strong>Promessa:</strong> apresentar e cobrar o primeiro projeto comercial como estratégia de negócio, não como decoração.</p>
+        <ul class="dots">
+          <li>Checklist de análise de ponto comercial</li>
+          <li>Checklist de requisitos técnicos e legais (bombeiros, acessibilidade, vigilância sanitária)</li>
+          <li>Planilha de precificação de projeto comercial</li>
+          <li>Modelo de proposta para empresário</li>
+          <li>Modelo de contrato com escopo e limite de revisões</li>
+          <li><strong>Order bump:</strong> roteiro de reunião de briefing comercial</li>
+        </ul>
+        <p class="note">Contrato revisado por advogado antes da venda. Checklists legais são referência; normas variam por atividade, imóvel e município.</p>
+      </div>
+      <div class="card beige rv">
+        <span class="tag pill">Masterclass · R$97–197</span>
+        <h3>Masterclass: A arquitetura da venda</h3>
+        <p><strong>Formato:</strong> aula ao vivo de 2 a 3 horas, depois vendida gravada como upsell do kit.</p>
+        <ul class="dots">
+          <li><strong>Anatomia de um projeto:</strong> as decisões por trás de um case de grande marca</li>
+          <li>Como o espaço influencia percepção de valor e decisão de compra</li>
+          <li>As quatro lentes: marca, consumidor, operação e viabilidade</li>
+          <li>Como apresentar um projeto comercial para um empresário</li>
+          <li><strong>Pitch final:</strong> mentoria piloto e lista de espera da formação</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block t">
+  <div class="wrap">
+    <div class="eyebrow rv">06 · Academy em detalhe</div>
+    <h2 class="rv wide">Formação e mentoria</h2>
+    <div class="card sage mt-m rv">
+      <span class="tag pill">Formação · R$997–2.497</span>
+      <h3>Formação em Arquitetura Comercial · Método VENDER</h3>
+      <p><strong>Promessa:</strong> projetar, precificar e vender projetos comerciais que fazem sentido para o negócio do cliente.</p>
+      <table class="tbl mt-s">
+        <thead><tr><th style="width:28%">Módulo</th><th>Conteúdo</th></tr></thead>
+        <tbody>
+          <tr><td>0 · Negócio</td><td data-l="Conteúdo">Mentalidade de dono de escritório, custos reais, precificação por valor.</td></tr>
+          <tr><td>V · Visão de negócio</td><td data-l="Conteúdo">Briefing comercial, modelo de negócio, ticket, público e concorrência do cliente.</td></tr>
+          <tr><td>E · Essência da marca</td><td data-l="Conteúdo">Traduzir posicionamento e identidade em espaço.</td></tr>
+          <tr><td>N · Experiência</td><td data-l="Conteúdo">Luz, cor, aroma, acústica e conforto, com responsabilidade sobre evidências.</td></tr>
+          <tr><td>D · Design estratégico</td><td data-l="Conteúdo">Layout, jornada, exposição e fluxos.</td></tr>
+          <tr><td>E · Engenharia e execução</td><td data-l="Conteúdo">Normas, licenciamento, acessibilidade, orçamento e obra.</td></tr>
+          <tr><td>R · Resultados</td><td data-l="Conteúdo">Indicadores, pós-ocupação, manuais e expansão.</td></tr>
+          <tr><td>+ Venda</td><td data-l="Conteúdo">Captação de empresários, proposta, apresentação e contrato.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="panel mt-s rv">
+      <span class="tag pill">Mentoria · R$3k–15k</span>
+      <h3>Mentoria em grupo e individual</h3>
+      <p><strong>Grupo (R$3–6 mil):</strong> turmas de até 10 pessoas, discussão de casos, análise de projetos reais, precificação e posicionamento.</p>
+      <p style="margin-top:12px"><strong>Individual (R$8–15 mil):</strong> para escritórios que querem redes, franquias e marcas como clientes. Venda por aplicação e call de diagnóstico; a primeira turma pode ser piloto com preço de fundador em troca de depoimentos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 07 METAS -->
+<section class="block alt" id="metas">
+  <div class="wrap">
+    <div class="eyebrow rv">07 · Metas</div>
+    <h2 class="rv wide">Primeiro objetivo: <em>R$ 30 mil</em> em 30 dias</h2>
+    <p class="lead rv">Validar as ofertas de serviço usando a rede de contatos existente, sem depender do crescimento do Instagram. A Academy entra em paralelo, financiada pelo tráfego.</p>
+    <div class="g3 mt-m">
+      <div class="card kpi rv"><div class="big">R$ 10 mil</div><small>4 consultorias × R$ 2.500</small></div>
+      <div class="card kpi rv"><div class="big">R$ 10 mil</div><small>2 diagnósticos × R$ 5.000</small></div>
+      <div class="card kpi accent rv"><div class="big">R$ 10 mil</div><small>Entrada de 1 novo projeto</small></div>
+    </div>
+    <p class="note rv">Meta hipotética de recebimentos brutos, antes de impostos e custos; depende de fechamento e pagamento.</p>
+    <h3 class="sub-h rv">Potencial de receita em um mês (simulação)</h3>
+    <table class="tbl rv">
+      <thead><tr><th>Frente</th><th>Volume</th><th class="r">Vendas</th></tr></thead>
+      <tbody>
+        <tr><td>Projetos comerciais</td><td data-l="Volume">6 × R$ 30.000</td><td class="r price" data-l="Vendas">R$ 180.000</td></tr>
+        <tr><td>Desenvolvimento de marcas</td><td data-l="Volume">1 × R$ 60.000</td><td class="r price" data-l="Vendas">R$ 60.000</td></tr>
+        <tr><td>Contratos recorrentes</td><td data-l="Volume">8 × R$ 7.500</td><td class="r price" data-l="Vendas">R$ 60.000</td></tr>
+        <tr><td>Alunos</td><td data-l="Volume">20 × R$ 1.497</td><td class="r price" data-l="Vendas">R$ 29.940</td></tr>
+        <tr><td>Consultorias</td><td data-l="Volume">4 × R$ 2.500</td><td class="r price" data-l="Vendas">R$ 10.000</td></tr>
+        <tr class="total"><td>Total bruto / mês</td><td data-l="Projeção">Projeção anual teórica: R$ 4.079.280</td><td class="r price" data-l="Total" style="font-size:21px">R$ 339.940</td></tr>
+      </tbody>
+    </table>
+    <p class="note rv">Simulação de valor de contratos, não lucro ou caixa. Projetos podem ser parcelados e exigir equipe.</p>
+    <div class="panel mt-m rv">
+      <h3>Ser a inteligência que conecta tudo</h3>
+      <p>A empresa escala por coordenação, não por centralizar cada tarefa na fundadora. Kelly fica com método, relacionamento, estratégia, qualidade e decisões-chave; parceiros cobrem arquitetura e engenharia, branding e design, marketing e audiovisual, finanças e operação, com escopo, margem e responsável técnico definidos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 AUDIÊNCIA -->
+<section class="chapter" id="audiencia">
+  <span class="num">08</span>
+  <div class="wrap">
+    <div class="eyebrow rv">Capítulo 08</div>
+    <h2 class="rv">Construção de <em>audiência</em></h2>
+    <p class="rv">Uma autoridade, uma narrativa, três públicos. Quatro motores trabalhando juntos.</p>
+  </div>
+</section>
+
+<section class="block t">
+  <div class="wrap">
+    <div class="eyebrow rv">08 · Audiência</div>
+    <h2 class="rv wide">Os quatro motores</h2>
+    <div class="g2 mt-m">
+      <div class="card rose rv">
+        <span class="tag">Motor 1</span><h3>Rede e prospecção</h3>
+        <p>O motor do caixa imediato.</p>
+        <ul class="dots"><li>Reativar empresários e clientes antigos</li><li>Oferecer diagnósticos comerciais pagos</li><li>Prospecção ativa toda semana, inclusive via LinkedIn</li></ul>
+      </div>
+      <div class="card beige rv">
+        <span class="tag">Motor 2</span><h3>Tráfego pago</h3>
+        <p>Compra a atenção que ainda não existe.</p>
+        <ul class="dots"><li>Vendas diretas do kit (perpétuo)</li><li>Distribuição dos melhores conteúdos para público qualificado</li><li>Captação de empresários para o diagnóstico</li><li>Remarketing para masterclass e mentoria</li></ul>
+      </div>
+      <div class="card sage rv">
+        <span class="tag">Motor 3</span><h3>Conteúdo multicanal</h3>
+        <p>Um conteúdo central, quatro canais, sem quatro operações paralelas.</p>
+        <ul class="dots"><li><strong>Instagram:</strong> 4 Reels + 1 carrossel/semana, stories de bastidores</li><li><strong>TikTok:</strong> 4–5 vídeos/semana, linguagem direta</li><li><strong>LinkedIn:</strong> 2 posts/semana para empresários</li><li><strong>YouTube:</strong> 2 vídeos/mês de 10–20 min</li></ul>
+      </div>
+      <div class="card rv">
+        <span class="tag">Motor 4</span><h3>Lista e autoridade emprestada</h3>
+        <p>Ativos que não dependem de algoritmo.</p>
+        <ul class="dots"><li>Compradores, leads e lista de espera da Academy</li><li>Comunidade de WhatsApp e e-mail semanal</li><li>Podcasts, palestras, faculdades e eventos de varejo e franquias</li><li>Collabs com fornecedores e marcas</li></ul>
+      </div>
+    </div>
+    <p class="note rv">Prioridade: Instagram, TikTok e LinkedIn. Frequências são hipóteses de teste, não regras de algoritmo.</p>
+  </div>
+</section>
+
+<section class="block t">
+  <div class="wrap">
+    <div class="eyebrow rv">08 · Perfil e conversão</div>
+    <h2 class="rv wide">Converter autoridade em <em>negócios</em></h2>
+    <div class="ig mt-m rv">
+      <div class="av"><img src="img/expert-1.jpg" alt="Kelly Matusiak" loading="lazy"></div>
+      <div>
+        <div class="h">Perfil conceitual · @kellymatusiak.arq</div>
+        <h4>Kelly Matusiak | Arquitetura &amp; Negócios</h4>
+        <p>Arquiteta · Diretora criativa · Empresária<br>Arquitetura estratégica para marcas que querem vender mais.<br>10 anos transformando espaços em negócios.<br>Projetos • Marcas • Formação · Conheça nossas soluções ↓</p>
+        <div class="hl"><span>Projetos</span><span>Método</span><span>Marcas</span><span>Academy</span><span>Bastidores</span></div>
+      </div>
+    </div>
+    <p class="note rv">Destaques: Projetos · Método · Marcas · Academy · Bastidores. Nome de usuário e bio são sugestões.</p>
+    <h3 class="sub-h rv">O link da bio segmenta a intenção</h3>
+    <table class="tbl rv">
+      <thead><tr><th style="width:16%">Rota</th><th style="width:30%">Intenção</th><th>Caminho</th></tr></thead>
+      <tbody>
+        <tr><td>Studio</td><td data-l="Intenção">"Quero melhorar meu negócio"</td><td data-l="Caminho">Diagnóstico comercial pago → proposta de projeto ou contrato de expansão</td></tr>
+        <tr><td>Business</td><td data-l="Intenção">"Quero criar uma marca"</td><td data-l="Caminho">Sessão estratégica → proposta multidisciplinar por etapas</td></tr>
+        <tr><td>Academy</td><td data-l="Intenção">"Quero aprender arquitetura comercial"</td><td data-l="Caminho">Kit ou aula introdutória → masterclass → formação ou mentoria</td></tr>
+      </tbody>
+    </table>
+    <p class="note rv">Cada rota com apresentação, formulário de qualificação, CTA e acompanhamento em CRM.</p>
+    <h3 class="sub-h rv">Iscas gratuitas da Academy</h3>
+    <table class="tbl rv">
+      <thead><tr><th>Isca</th><th style="width:36%">Dor que ataca</th></tr></thead>
+      <tbody>
+        <tr><td>Checklist: o que analisar antes de projetar uma loja</td><td data-l="Dor que ataca">Domínio do comercial e legislação</td></tr>
+        <tr><td>Calculadora de honorários de projeto comercial</td><td data-l="Dor que ataca">Precificação</td></tr>
+        <tr><td>Aula: Anatomia de um projeto para grande marca</td><td data-l="Dor que ataca">Autoridade e venda para empresário</td></tr>
       </tbody>
     </table>
   </div>
 </section>
 
-<section class="block tight">
+<!-- 09 EDITORIAL -->
+<section class="block alt" id="editorial">
   <div class="wrap">
-    <div class="eyebrow rv">04 · Produtos em detalhe</div>
-    <h2 class="rv">Entrada e aquecimento</h2>
-    <div class="rule rv"></div>
+    <div class="eyebrow rv">09 · Linha editorial</div>
+    <h2 class="rv wide">Cinco pilares e sete séries</h2>
+    <table class="tbl mt-m rv">
+      <thead><tr><th style="width:38%">Pilar</th><th style="width:18%">Peso</th><th>Função</th></tr></thead>
+      <tbody>
+        <tr><td>Inteligência comercial e comportamento</td><td data-l="Peso"><span class="wbar" style="--w:30"><span></span>30%</span></td><td data-l="Função">Atrair empresários e gerar alcance</td></tr>
+        <tr><td>Cases, projetos e grandes marcas</td><td data-l="Peso"><span class="wbar" style="--w:25"><span></span>25%</span></td><td data-l="Função">Demonstrar repertório e decisões reais</td></tr>
+        <tr><td>Educação técnica para arquitetos</td><td data-l="Peso"><span class="wbar" style="--w:20"><span></span>20%</span></td><td data-l="Função">Construir audiência para a Academy</td></tr>
+        <tr><td>Criação de marcas e negócios</td><td data-l="Peso"><span class="wbar" style="--w:15"><span></span>15%</span></td><td data-l="Função">Atrair empreendedores e investidores</td></tr>
+        <tr><td>Marca pessoal e bastidores</td><td data-l="Peso"><span class="wbar" style="--w:10"><span></span>10%</span></td><td data-l="Função">Humanizar e fortalecer percepção de valor</td></tr>
+      </tbody>
+    </table>
+    <p class="note rv">Ajustar a distribuição conforme leads qualificados, conversas comerciais e vendas, não apenas seguidores. Quando o tráfego da Academy estiver rodando, o pilar técnico pode subir para alimentar criativos.</p>
+    <h3 class="sub-h rv">Séries fixas</h3>
+    <table class="tbl rv">
+      <tbody>
+        <tr><td class="num">01</td><td>A arquitetura da venda</td><td>Como espaços influenciam decisões de compra</td></tr>
+        <tr><td class="num">02</td><td>Por trás das grandes marcas</td><td>Estratégias de experiência e posicionamento</td></tr>
+        <tr><td class="num">03</td><td>Se essa marca fosse minha</td><td>Análises e propostas de reposicionamento</td></tr>
+        <tr><td class="num">04</td><td>O que a faculdade não ensina</td><td>Comercial, técnica, legislação e negócios (Academy)</td></tr>
+        <tr><td class="num">05</td><td>Do zero à marca</td><td>Desenvolvimento de negócios desde a ideia</td></tr>
+        <tr><td class="num">06</td><td>Anatomia de um projeto</td><td>Decisões, bastidores e raciocínio estratégico</td></tr>
+        <tr><td class="num">07</td><td>O olhar da arquiteta</td><td>Análises de restaurantes, hotéis, lojas e clínicas</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
 
-    <div class="card c-rose rv">
-      <span class="tag">Low ticket · R$27–97</span>
-      <h3>Kit do Arquiteto Lucrativo</h3>
-      <p><strong>Promessa:</strong> sair da precificação no chute e apresentar uma proposta profissional já no próximo cliente.</p>
-      <div class="grid-2" style="gap:0 40px">
+<section class="block t">
+  <div class="wrap">
+    <div class="eyebrow rv">09 · Conteúdo</div>
+    <h2 class="rv wide">30 ideias para começar</h2>
+    <div class="ideas mt-m">
+      <div class="rv">
+        <h4>Dias 01–10 · Tese</h4>
+        <ol>
+          <li><span>01</span>Eu não projeto lojas apenas bonitas. Eu projeto para vender.</li>
+          <li><span>02</span>Por que algumas lojas parecem caras antes do preço?</li>
+          <li><span>03</span>O erro de alugar um ponto sem análise prévia.</li>
+          <li><span>04</span>Como a iluminação altera a percepção de valor.</li>
+          <li><span>05</span>O que aprendi projetando para grandes marcas.</li>
+          <li><span>06</span>Se eu tivesse que criar uma cafeteria do zero.</li>
+          <li><span>07</span>O que torna um restaurante memorável?</li>
+          <li><span>08</span>Por que arquitetura comercial não é decoração?</li>
+          <li><span>09</span>Como o layout pode influenciar o ticket médio.</li>
+          <li><span>10</span>O que saber antes de projetar um restaurante.</li>
+        </ol>
+      </div>
+      <div class="rv">
+        <h4>Dias 11–20 · Experiência</h4>
+        <ol>
+          <li><span>11</span>O que a fachada comunica antes de o cliente entrar.</li>
+          <li><span>12</span>Experiência premium sem materiais caríssimos.</li>
+          <li><span>13</span>Identidade visual versus experiência de marca.</li>
+          <li><span>14</span>Se um chef me procurasse querendo vender yakisoba.</li>
+          <li><span>15</span>Por que um projeto bonito pode fracassar?</li>
+          <li><span>16</span>Como aromas influenciam a percepção de um ambiente.</li>
+          <li><span>17</span>Acessibilidade também é estratégia de negócio.</li>
+          <li><span>18</span>O que analisar antes de projetar uma franquia.</li>
+          <li><span>19</span>Como projetar espaços para serem replicados.</li>
+          <li><span>20</span>Seu cliente não compra apenas o seu produto.</li>
+        </ol>
+      </div>
+      <div class="rv">
+        <h4>Dias 21–30 · Negócio</h4>
+        <ol>
+          <li><span>21</span>O que a arquitetura pode aprender com o marketing.</li>
+          <li><span>22</span>Legislação: o que observar antes de abrir uma loja.</li>
+          <li><span>23</span>Como o espaço sustenta percepção de preço premium.</li>
+          <li><span>24</span>O erro de projetar antes do posicionamento.</li>
+          <li><span>25</span>Como o fluxo dos funcionários afeta a experiência.</li>
+          <li><span>26</span>Como apresentar um projeto para um empresário.</li>
+          <li><span>27</span>Quanto custa um projeto comercial mal planejado?</li>
+          <li><span>28</span>Bastidores da criação de uma loja-conceito.</li>
+          <li><span>29</span>Como eu reposicionaria uma marca que não vende.</li>
+          <li><span>30</span>Os seis pilares do Método VENDER.</li>
+        </ol>
+      </div>
+    </div>
+    <p class="note rv">Sugestão de pauta, não obrigação de publicação diária. Os Reels de melhor retenção viram criativos de anúncio.</p>
+  </div>
+</section>
+
+<section class="block t">
+  <div class="wrap">
+    <div class="eyebrow rv">09 · Primeiro vídeo</div>
+    <h2 class="rv wide">Manifesto de posicionamento</h2>
+    <p class="lead rv">Gravar em um ambiente arquitetonicamente relevante, intercalando fala e imagens de projetos. Serve como vídeo fixado no perfil e criativo de topo de funil.</p>
+    <div class="script mt-m rv">
+      <p>Uma loja bonita não necessariamente é uma loja que vende. E esse talvez seja um dos maiores erros de quem investe em arquitetura comercial.</p>
+      <p>Há 10 anos, desenvolvo projetos para marcas e negócios. Ao longo dessa trajetória, entendi que a arquitetura vai muito além da estética.</p>
+      <p>A iluminação, o aroma, o layout, a apresentação dos produtos e o caminho que o consumidor percorre influenciam a maneira como ele percebe uma marca.</p>
+      <p>Mas tudo isso precisa funcionar tecnicamente, operacionalmente e financeiramente. Por isso, antes de pensar em um espaço, eu penso no negócio.</p>
+      <p>Aqui, quero compartilhar como marcas constroem experiências, como transformar ideias em negócios e como a arquitetura pode ser uma ferramenta de posicionamento, crescimento e vendas.</p>
+      <p class="last">Criar espaços bonitos é parte do nosso trabalho. Criar espaços que fazem sentido para o negócio é o nosso diferencial.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 TRÁFEGO -->
+<section class="block alt" id="trafego">
+  <div class="wrap">
+    <div class="eyebrow rv">10 · Tráfego pago</div>
+    <h2 class="rv wide">Dois funis, uma conta</h2>
+    <div class="g2 mt-m">
+      <div class="card beige rv">
+        <h3>Funil Academy</h3>
+        <p>Anúncio (dor do arquiteto) → kit + order bump → upsell da masterclass → comunidade → mentoria e formação.</p>
+        <p><strong>Métrica-chave:</strong> o front-end paga o tráfego.</p>
+      </div>
+      <div class="card rose rv">
+        <h3>Funil Studio e Business</h3>
+        <p>Anúncio e conteúdo (dor do empresário) → formulário de qualificação → diagnóstico ou sessão estratégica paga → proposta.</p>
+        <p><strong>Métrica-chave:</strong> custo por reunião qualificada.</p>
+      </div>
+    </div>
+    <h3 class="sub-h rv">Validação: teste de ângulos da Academy</h3>
+    <table class="tbl rv">
+      <thead><tr><th style="width:26%">Ângulo</th><th>Gancho de exemplo</th></tr></thead>
+      <tbody>
+        <tr><td>A · Faculdade não ensina</td><td data-l="Gancho">"A faculdade te ensinou a projetar. Ninguém te ensinou a projetar para vender."</td></tr>
+        <tr><td>B · Precificação</td><td data-l="Gancho">"Se você cobra projeto comercial por m², está deixando dinheiro na mesa."</td></tr>
+        <tr><td>C · Grandes marcas</td><td data-l="Gancho">"O que aprendi projetando para grandes marcas e que você pode aplicar no próximo cliente."</td></tr>
+        <tr><td>D · Empresário</td><td data-l="Gancho">"O empresário não quer ver seu render. Quer saber se o espaço vai vender."</td></tr>
+      </tbody>
+    </table>
+    <h3 class="sub-h rv">Estrutura de campanhas</h3>
+    <table class="tbl rv">
+      <thead><tr><th style="width:24%">Campanha</th><th style="width:22%">Objetivo</th><th>Público e criativo</th></tr></thead>
+      <tbody>
+        <tr><td>Vendas · Kit</td><td data-l="Objetivo">Compra</td><td data-l="Público e criativo">Arquitetos e designers (interesses e Advantage+), 4 ângulos; escalar o vencedor.</td></tr>
+        <tr><td>Leads · Diagnóstico</td><td data-l="Objetivo">Lead qualificado</td><td data-l="Público e criativo">Donos de negócio, varejo, food service e franquias; cases e "loja bonita que não vende".</td></tr>
+        <tr><td>Distribuição</td><td data-l="Objetivo">Engajamento</td><td data-l="Público e criativo">Melhores Reels para construir prova social no perfil.</td></tr>
+        <tr><td>Remarketing</td><td data-l="Objetivo">Conversão</td><td data-l="Público e criativo">Engajados, visitantes e compradores, com masterclass, mentoria e diagnóstico.</td></tr>
+      </tbody>
+    </table>
+    <p class="note rv">Orçamento, metas de CPA e divisão de verba a definir com a Kelly conforme o caixa e recalibrar com os dados das primeiras semanas. Pixel e API de Conversões com eventos de compra, lead e aplicação; UTMs por campanha e ângulo.</p>
+  </div>
+</section>
+
+<!-- 11 CASES -->
+<section class="block" id="cases">
+  <div class="wrap">
+    <div class="eyebrow rv">11 · Autoridade</div>
+    <h2 class="rv wide">Transformar projetos em estudos de <em>caso</em></h2>
+    <p class="lead rv">Mostrar por que cada decisão existe, não apenas como o espaço ficou. Os cases alimentam conteúdo, anúncios, propostas, masterclass e formação.</p>
+    <div class="g4 mt-m">
+      <div class="card rv"><span class="tag">Case</span><h3>Jacques Janine</h3><p>Como experiência e padronização podem elevar a percepção de valor de uma rede de beleza.</p></div>
+      <div class="card rv"><span class="tag">Case</span><h3>ODARA</h3><p>Como traduzir identidade e operação em uma experiência física coerente com a marca.</p></div>
+      <div class="card rv"><span class="tag">Case</span><h3>Mula Coffee</h3><p>Como materialidade, narrativa e jornada podem construir o conceito de uma cafeteria.</p></div>
+      <div class="card rv"><span class="tag">Case</span><h3>Expansão e franquias</h3><p>Como manter a experiência de marca entre diferentes pontos e cidades.</p></div>
+    </div>
+    <p class="note rv">Publicar imagens, nomes e informações comerciais somente quando autorizados.</p>
+    <h3 class="sub-h rv">Provar valor sem prometer o que não se controla</h3>
+    <div class="g4">
+      <div class="card rose rv"><h5>Comercial</h5><p>Faturamento por m², ticket médio, conversão de visitantes em compradores.</p></div>
+      <div class="card beige rv"><h5>Experiência</h5><p>Feedback, avaliação da jornada, retorno e fidelização.</p></div>
+      <div class="card sage rv"><h5>Operação</h5><p>Tempo de atendimento, fluxos, gargalos, desperdícios e capacidade.</p></div>
+      <div class="card rv"><h5>Método</h5><p>Antes e depois em períodos comparáveis, registrando intervenções simultâneas e limites da análise.</p></div>
+    </div>
+    <p class="note rv">Não atribuir à arquitetura isoladamente ganhos que também dependam de marketing, preço, operação ou sazonalidade. Isso vale também para os anúncios.</p>
+  </div>
+</section>
+
+<!-- 12 CRONOGRAMA -->
+<section class="block alt" id="cronograma">
+  <div class="wrap">
+    <div class="eyebrow rv">12 · Implementação</div>
+    <h2 class="rv wide">Cronograma de 90 dias</h2>
+    <div class="mt-m">
+      <div class="tl-row rv">
+        <div><small>Dias 01–07</small><h3>Preparação</h3></div>
         <ul class="dots">
-          <li>Planilha de precificação (horas, custos fixos, margem, comparativo com a tabela do CAU)</li>
-          <li>Modelo de proposta comercial em padrão alto</li>
-          <li>Modelo de contrato com escopo e limite de revisões</li>
-        </ul>
-        <ul class="dots">
-          <li>Roteiro de reunião de apresentação de honorários</li>
-          <li>Aula curta: "como apresentar o preço sem travar"</li>
-          <li><strong>Order bump:</strong> pacote de scripts de follow-up por WhatsApp</li>
+          <li>Definir promessa central e as três ofertas iniciais</li>
+          <li>Organizar portfólio e cases autorizados</li>
+          <li>Atualizar Instagram e LinkedIn (bio, destaques, posts-base)</li>
+          <li>Gravar os primeiros dez vídeos, começando pelo manifesto</li>
+          <li>Criar a apresentação da consultoria estratégica</li>
         </ul>
       </div>
-      <p class="note">O contrato deve ser revisado por advogado antes da venda; o kit entrega um modelo de referência, não assessoria jurídica.</p>
+      <div class="tl-row rv">
+        <div><small>Dias 08–30</small><h3>Caixa e autoridade</h3></div>
+        <ul class="dots">
+          <li>Reativar empresários e clientes antigos; prospecção toda semana</li>
+          <li>Vender consultorias e diagnósticos pagos (meta: R$ 30 mil)</li>
+          <li>Publicar com consistência nos três canais prioritários</li>
+          <li>Produzir o kit, a página de vendas, pixel e CAPI</li>
+          <li>Rodar o teste de ângulos da Academy; abrir lista de espera</li>
+        </ul>
+      </div>
+      <div class="tl-row rv">
+        <div><small>Dias 31–60</small><h3>Validação</h3></div>
+        <ul class="dots">
+          <li>Escalar o ângulo vencedor do kit; ativar remarketing e iscas</li>
+          <li>Primeira masterclass paga, depois vendida gravada como upsell</li>
+          <li>Turma piloto da mentoria</li>
+          <li>Formalizar parceiros de branding e marketing</li>
+          <li>Produzir cases com indicadores reais; estruturar o método em material didático</li>
+        </ul>
+      </div>
+      <div class="tl-row rv">
+        <div><small>Dias 61–90</small><h3>Estruturação</h3></div>
+        <ul class="dots">
+          <li>Lançar a primeira turma oficial da mentoria com depoimentos do piloto</li>
+          <li>Pré-venda da formação para a base (compradores, lista de espera, engajados)</li>
+          <li>Apresentar o serviço de criação de negócios (Business)</li>
+          <li>Propor contratos recorrentes às marcas</li>
+          <li>Implementar CRM e revisar faturamento, margem e aquisição</li>
+        </ul>
+      </div>
     </div>
+  </div>
+</section>
 
-    <div class="card c-beige mt-s rv">
-      <span class="tag">Workshop · R$47–197</span>
-      <h3>Workshop: Como cobrar e fechar projetos de alto padrão</h3>
-      <p><strong>Formato:</strong> aula ao vivo de 2 a 3 horas, depois vendida gravada como upsell do kit.</p>
+<!-- 13 MÉTRICAS -->
+<section class="block" id="metricas">
+  <div class="wrap">
+    <div class="eyebrow rv">13 · Métricas</div>
+    <h2 class="rv wide">O que medir</h2>
+    <div class="g2 mt-m" style="gap:48px">
+      <div class="rv">
+        <h3>Academy</h3>
+        <table class="tbl">
+          <thead><tr><th>Indicador</th><th>Por que importa</th></tr></thead>
+          <tbody>
+            <tr><td>ROAS do front-end</td><td data-l="Por que importa">Kit + bump + upsell pagam o tráfego?</td></tr>
+            <tr><td>CTR e hook rate por ângulo</td><td data-l="Por que importa">Qual dor chama atenção</td></tr>
+            <tr><td>Compradores acumulados</td><td data-l="Por que importa">A audiência real</td></tr>
+            <tr><td>Ascensão</td><td data-l="Por que importa">% que compra o degrau seguinte</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="rv">
+        <h3>Studio e Business</h3>
+        <table class="tbl">
+          <thead><tr><th>Indicador</th><th>Por que importa</th></tr></thead>
+          <tbody>
+            <tr><td>Reuniões qualificadas</td><td data-l="Por que importa">Volume do funil comercial</td></tr>
+            <tr><td>Taxa de fechamento</td><td data-l="Por que importa">Força da proposta</td></tr>
+            <tr><td>Margem e horas de execução</td><td data-l="Por que importa">Saúde do serviço</td></tr>
+            <tr><td>Recebimentos efetivos</td><td data-l="Por que importa">Caixa real, não contratos</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <h3 class="sub-h rv">Horizonte de três anos</h3>
+    <div class="g3">
+      <div class="card rose rv"><span class="year">2027</span><h5>Consolidação</h5><p>Posicionamento nacional, método autoral, projetos premium, primeiras turmas e braço de criação de negócios.</p></div>
+      <div class="card beige rv"><span class="year">2028</span><h5>Escala</h5><p>Equipe multidisciplinar, contratos recorrentes, formação consolidada, palestras e expansão.</p></div>
+      <div class="card accent rv"><span class="year">2029</span><h5>Autoridade</h5><p>Referência em inteligência comercial aplicada à arquitetura; propriedade intelectual e licenciamento do método.</p></div>
+    </div>
+    <p class="note rv">Metas condicionadas à validação e à capacidade de execução. Participação societária em negócios de clientes é possibilidade futura, sujeita a análise financeira e jurídica.</p>
+    <div class="panel mt-l rv">
+      <h3>Próximos passos imediatos</h3>
       <ul class="dots">
-        <li><strong>Raio-x de case:</strong> a proposta, a negociação e a entrega de um projeto grande dela</li>
-        <li>Como o cliente de alto padrão decide quem contratar</li>
-        <li>Precificação por valor vs. por m²</li>
-        <li>Os erros de contrato que custam caro em obra grande</li>
-        <li><strong>Pitch final:</strong> curso principal e aplicação para mentoria</li>
+        <li>Confirmar cases e números autorizados para publicação e anúncios</li>
+        <li>Fechar nome, conteúdo e ticket do kit</li>
+        <li>Definir orçamento inicial de tráfego para a validação</li>
+        <li>Agendar a gravação do manifesto e dos primeiros dez vídeos</li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="block tight">
-  <div class="wrap">
-    <div class="eyebrow rv">04 · Produtos em detalhe</div>
-    <h2 class="rv">Produto principal e premium</h2>
-    <div class="rule rv"></div>
-
-    <div class="card c-sage rv">
-      <span class="tag">Curso · R$497–1.497</span>
-      <h3>Escritório Lucrativo (nome provisório)</h3>
-      <p><strong>Promessa:</strong> um método completo para precificar, vender e conduzir projetos com margem, do primeiro contato à entrega.</p>
-      <table class="tbl mt-s">
-        <thead><tr><th style="width:28%">Módulo</th><th>Conteúdo</th></tr></thead>
-        <tbody>
-          <tr><td>1 · Fundamentos</td><td data-l="Conteúdo">Mentalidade de dono de escritório, custos reais, meta de faturamento.</td></tr>
-          <tr><td>2 · Precificação</td><td data-l="Conteúdo">Hora técnica, precificação por valor, faixas de serviço.</td></tr>
-          <tr><td>3 · Posicionamento</td><td data-l="Conteúdo">Nicho, portfólio, como parecer o arquiteto do alto padrão.</td></tr>
-          <tr><td>4 · Captação</td><td data-l="Conteúdo">Indicação ativa, Instagram, parcerias com fornecedores e corretores.</td></tr>
-          <tr><td>5 · Venda</td><td data-l="Conteúdo">Reunião de briefing, proposta, apresentação de honorários, objeções.</td></tr>
-          <tr><td>6 · Contrato e escopo</td><td data-l="Conteúdo">Limite de revisões, aditivos, etapas de pagamento.</td></tr>
-          <tr><td>7 · Entrega e obra</td><td data-l="Conteúdo">Gestão do cliente, cronograma, relação com fornecedores.</td></tr>
-          <tr><td>8 · Cases</td><td data-l="Conteúdo">Estudo completo dos projetos grandes da expert.</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="dark mt-s rv">
-      <span class="tag">Mentoria · R$3k–15k</span>
-      <h3>Mentoria para escritórios em escala</h3>
-      <p><strong>Para quem:</strong> arquitetos que já faturam e querem contratos maiores (alto padrão, corporativo, incorporação).</p>
-      <p class="mt-s"><strong>Formato sugerido:</strong> grupo de até 10 pessoas por 3 a 6 meses, com encontros quinzenais, análise de propostas reais e hot seats. Versão individual com ticket maior.</p>
-      <p class="mt-s"><strong>Venda:</strong> formulário de aplicação e call de diagnóstico. A primeira turma pode ser beta, com preço de fundador, em troca de depoimentos.</p>
-    </div>
-  </div>
-</section>
-
-<!-- 05 DIVIDER with photo -->
-<section class="chapter" id="audiencia">
-  <div class="wrap chapter-split">
-    <div>
-      <span class="num rv">05</span>
-      <h2 class="rv">Construção de audiência</h2>
-      <p class="rv">Quatro motores trabalhando juntos: tráfego pago, conteúdo orgânico, lista própria e autoridade emprestada.</p>
-    </div>
-    <div class="ph-wrap" style="justify-self:end">
-      <div class="ph reveal-img"><img src="img/expert-3.jpg" alt="A expert" data-par="-10" width="557" height="724" loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <div class="eyebrow rv">05 · Audiência</div>
-    <h2 class="rv">Os quatro motores</h2>
-    <div class="rule rv"></div>
-    <div class="grid-2">
-      <div class="card c-rose rv">
-        <h3>1 · Tráfego pago</h3>
-        <p>O motor principal no início. Compra a atenção que ainda não existe.</p>
-        <ul class="dots">
-          <li>Vendas diretas do kit (perpétuo)</li>
-          <li>Impulsionamento dos melhores conteúdos para seguidores qualificados</li>
-          <li>Remarketing de quem engajou para workshop e mentoria</li>
-        </ul>
-      </div>
-      <div class="card c-beige rv">
-        <h3>2 · Conteúdo orgânico</h3>
-        <p>Sustenta a autoridade; é o que o lead vê quando visita o perfil.</p>
-        <ul class="dots">
-          <li>Instagram como canal principal (Reels e carrosséis)</li>
-          <li>3 a 5 publicações por semana, mais stories diários</li>
-          <li>Perfil otimizado: bio com promessa, destaques de cases</li>
-        </ul>
-      </div>
-      <div class="card c-sage rv">
-        <h3>3 · Lista própria</h3>
-        <p>O ativo que não depende de algoritmo.</p>
-        <ul class="dots">
-          <li>Compradores do kit e leads da isca</li>
-          <li>Grupo ou comunidade de WhatsApp para aulas e ofertas</li>
-          <li>E-mail semanal com bastidores de projeto</li>
-        </ul>
-      </div>
-      <div class="card c-soft rv">
-        <h3>4 · Autoridade emprestada</h3>
-        <p>Acelera a credibilidade usando a audiência de outros.</p>
-        <ul class="dots">
-          <li>Collabs com fornecedores e marcas do alto padrão</li>
-          <li>Podcasts e lives de arquitetura e decoração</li>
-          <li>Palestras em faculdades, núcleos e eventos do setor</li>
-          <li>Parcerias com softwares e lojas que falam com arquitetos</li>
-        </ul>
-      </div>
-    </div>
-
-    <h3 class="sub-h rv">Iscas gratuitas para captar leads</h3>
-    <table class="tbl rv">
-      <thead><tr><th>Isca</th><th style="width:32%">Dor que ataca</th></tr></thead>
-      <tbody>
-        <tr><td>Calculadora de honorários <span style="font-weight:400;color:var(--ink-2)">(planilha simplificada)</span></td><td data-l="Dor que ataca">Precificação</td></tr>
-        <tr><td>Checklist: 10 cláusulas que evitam revisão infinita</td><td data-l="Dor que ataca">Escopo e contrato</td></tr>
-        <tr><td>Aula gratuita: <span style="font-weight:400;color:var(--ink-2)">raio-x de um projeto de grande porte</span></td><td data-l="Dor que ataca">Alto padrão e autoridade</td></tr>
-        <tr><td>Diagnóstico do escritório <span style="font-weight:400;color:var(--ink-2)">(quiz com resultado por perfil)</span></td><td data-l="Dor que ataca">Segmenta o lead pelo avatar</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- 06 EDITORIAL -->
-<section class="block tight" id="editorial">
-  <div class="wrap">
-    <div class="eyebrow rv">06 · Linha editorial</div>
-    <h2 class="rv">Pilares de conteúdo</h2>
-    <div class="rule rv"></div>
-    <p class="lead rv">Cada pilar tem uma função no funil. A proporção sugerida equilibra alcance, autoridade e conversão.</p>
-
-    <table class="tbl mt-m rv">
-      <thead><tr><th style="width:22%">Pilar</th><th style="width:15%">Peso</th><th style="width:19%">Função</th><th>Exemplos de pauta</th></tr></thead>
-      <tbody>
-        <tr><td>Raio-x de projeto</td><td data-l="Peso"><span class="wbar" style="--w:30"><span></span>30%</span></td><td data-l="Função">Autoridade e diferenciação</td><td data-l="Exemplos de pauta">"Quanto cobrei neste projeto e por quê" · "O erro que quase custou R$X nesta obra" · antes e depois com bastidor da negociação</td></tr>
-        <tr><td>Dinheiro no escritório</td><td data-l="Peso"><span class="wbar" style="--w:25"><span></span>25%</span></td><td data-l="Função">Dor e identificação</td><td data-l="Exemplos de pauta">"Por que cobrar por m² está te deixando pobre" · "A conta que todo arquiteto deveria fazer antes de orçar"</td></tr>
-        <tr><td>Venda e cliente</td><td data-l="Peso"><span class="wbar" style="--w:20"><span></span>20%</span></td><td data-l="Função">Conversão</td><td data-l="Exemplos de pauta">"Como responder 'tá caro'" · "O que falar na reunião de honorários" · roleplay de objeções</td></tr>
-        <tr><td>Polêmica do mercado</td><td data-l="Peso"><span class="wbar" style="--w:15"><span></span>15%</span></td><td data-l="Função">Alcance</td><td data-l="Exemplos de pauta">Projeto grátis de loja · RT · "arquiteto não é decorador" · desconto para fechar</td></tr>
-        <tr><td>Bastidor pessoal</td><td data-l="Peso"><span class="wbar" style="--w:10"><span></span>10%</span></td><td data-l="Função">Conexão</td><td data-l="Exemplos de pauta">Rotina, trajetória, primeiro projeto grande, erros do início de carreira</td></tr>
-      </tbody>
-    </table>
-
-    <h3 class="sub-h rv">Formatos prioritários</h3>
-    <div class="grid-3">
-      <div class="card c-rose rv"><h4 style="font-family:var(--sans);font-weight:600;font-size:16px">Reels</h4><p>Ganchos de dor e polêmica, 30 a 60 segundos. Servem de criativo para os anúncios.</p></div>
-      <div class="card c-beige rv"><h4 style="font-family:var(--sans);font-weight:600;font-size:16px">Carrossel</h4><p>Raio-x de projeto e frameworks de precificação. Geram salvamentos e compartilhamentos.</p></div>
-      <div class="card c-sage rv"><h4 style="font-family:var(--sans);font-weight:600;font-size:16px">Stories</h4><p>Bastidores diários, caixa de perguntas, enquetes de pesquisa e chamadas para ofertas.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 07 TRÁFEGO -->
-<section class="block" id="trafego">
-  <div class="wrap">
-    <div class="eyebrow rv">07 · Tráfego pago</div>
-    <h2 class="rv">Estrutura de tráfego e funil</h2>
-    <div class="rule rv"></div>
-
-    <h3 class="sub-h rv" style="margin-top:0">Fase de validação: teste de ângulos</h3>
-    <p class="rv">Antes de investir no curso, rodamos o mesmo produto de entrada com ângulos de dor diferentes para descobrir qual o mercado compra mais.</p>
-    <table class="tbl mt-s rv">
-      <thead><tr><th style="width:26%">Ângulo</th><th>Gancho de exemplo</th></tr></thead>
-      <tbody>
-        <tr><td>A · Precificação</td><td data-l="Gancho">"Se você cobra por m², está deixando dinheiro na mesa."</td></tr>
-        <tr><td>B · Revisão infinita</td><td data-l="Gancho">"Seu cliente pediu a 12ª alteração e você não cobrou nada?"</td></tr>
-        <tr><td>C · Alto padrão</td><td data-l="Gancho">"Como arquitetos fecham projetos de seis dígitos."</td></tr>
-        <tr><td>D · Indicação</td><td data-l="Gancho">"Seu escritório vive de indicação? Isso tem prazo de validade."</td></tr>
-      </tbody>
-    </table>
-
-    <h3 class="sub-h rv">Estrutura de campanhas</h3>
-    <table class="tbl rv">
-      <thead><tr><th style="width:24%">Campanha</th><th style="width:26%">Objetivo</th><th>Público e criativo</th></tr></thead>
-      <tbody>
-        <tr><td>Vendas · Kit</td><td data-l="Objetivo">Conversão (compra)</td><td data-l="Público e criativo">Interesses de arquitetura e Advantage+, criativos dos 4 ângulos; escalar o vencedor.</td></tr>
-        <tr><td>Distribuição de conteúdo</td><td data-l="Objetivo">Engajamento e seguidores</td><td data-l="Público e criativo">Melhores Reels orgânicos para público frio, para construir prova social no perfil.</td></tr>
-        <tr><td>Captação · Isca</td><td data-l="Objetivo">Leads</td><td data-l="Público e criativo">Calculadora ou checklist para quem não compra de primeira.</td></tr>
-        <tr><td>Remarketing</td><td data-l="Objetivo">Conversão</td><td data-l="Público e criativo">Engajados, visitantes e compradores, com ofertas de workshop e aplicação para mentoria.</td></tr>
-      </tbody>
-    </table>
-    <p class="note rv">Orçamento inicial, metas de CPA e divisão de verba devem ser definidos com a expert conforme o caixa disponível e recalibrados com os dados das primeiras semanas.</p>
-  </div>
-</section>
-
-<section class="block tight">
-  <div class="wrap">
-    <div class="eyebrow rv">07 · Funil</div>
-    <h2 class="rv">Jornada do cliente</h2>
-    <div class="rule rv"></div>
-    <table class="tbl rv">
-      <thead><tr><th style="width:20%">Etapa</th><th style="width:38%">O que acontece</th><th>Ponto de contato</th></tr></thead>
-      <tbody>
-        <tr><td>Descoberta</td><td data-l="O que acontece">Vê um Reel de dor ou polêmica</td><td data-l="Ponto de contato">Anúncio ou conteúdo impulsionado</td></tr>
-        <tr><td>Consideração</td><td data-l="O que acontece">Visita o perfil e vê os cases</td><td data-l="Ponto de contato">Destaques, carrosséis de raio-x</td></tr>
-        <tr><td>Primeira compra</td><td data-l="O que acontece">Compra o kit (com ou sem bump)</td><td data-l="Ponto de contato">Página de vendas e checkout</td></tr>
-        <tr><td>Upsell imediato</td><td data-l="O que acontece">Recebe a oferta do workshop</td><td data-l="Ponto de contato">Página de obrigado (one-click)</td></tr>
-        <tr><td>Relacionamento</td><td data-l="O que acontece">Entra na comunidade e consome bastidores</td><td data-l="Ponto de contato">WhatsApp, e-mail, stories</td></tr>
-        <tr><td>Ascensão</td><td data-l="O que acontece">Compra o curso ou aplica para mentoria</td><td data-l="Ponto de contato">Aula ao vivo, remarketing, call</td></tr>
-      </tbody>
-    </table>
-
-    <div class="grid-2 mt-m">
-      <div class="card c-beige rv">
-        <h3>Mecânica de financiamento</h3>
-        <p>O kit e o workshop existem para <strong>pagar a aquisição do cliente</strong>. Se a receita da primeira compra cobre o custo do anúncio, cada comprador entra na base praticamente sem custo e o lucro vem do curso e da mentoria. A meta do início é empatar o tráfego, não lucrar no low ticket.</p>
-      </div>
-      <div class="card c-rose rv">
-        <h3>Rastreamento obrigatório</h3>
-        <ul class="dots">
-          <li>Pixel e API de Conversões configurados no checkout e nas páginas</li>
-          <li>Eventos: visualização de página, início de checkout, compra, lead, aplicação</li>
-          <li>UTMs padronizadas por campanha e ângulo para ler o resultado de cada dor</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 08 CRONOGRAMA -->
-<section class="block" id="cronograma" style="background:#f6efe8">
-  <div class="wrap">
-    <div class="eyebrow rv">08 · Execução</div>
-    <h2 class="rv">Cronograma de 90 dias</h2>
-    <div class="rule rv"></div>
-    <div class="tl">
-      <div class="tl-row rv">
-        <div class="when"><small>Semanas 1–2</small><h3>Fundação</h3></div>
-        <ul class="dots">
-          <li>Definir nicho de atuação da expert e os cases que podem ser expostos (com autorização)</li>
-          <li>Reposicionar o Instagram: bio, foto, destaques de cases, 9 posts-base</li>
-          <li>Produzir o kit (planilha, proposta, contrato revisado, aula curta)</li>
-          <li>Página de vendas, checkout, pixel e CAPI</li>
-          <li>Gravar o primeiro lote de 8 a 12 criativos (4 ângulos)</li>
-        </ul>
-      </div>
-      <div class="tl-row rv">
-        <div class="when"><small>Semanas 3–5</small><h3>Validação</h3></div>
-        <ul class="dots">
-          <li>Rodar o teste de ângulos no kit e identificar a dor vencedora</li>
-          <li>Iniciar a rotina de conteúdo (3 a 5 posts por semana)</li>
-          <li>Abrir a comunidade de compradores no WhatsApp</li>
-          <li>Abrir a mentoria beta para até 5 pessoas, via aplicação</li>
-        </ul>
-      </div>
-      <div class="tl-row rv">
-        <div class="when"><small>Semanas 6–9</small><h3>Tração</h3></div>
-        <ul class="dots">
-          <li>Escalar os criativos vencedores e renovar os criativos cansados</li>
-          <li>Realizar o primeiro workshop ao vivo e transformá-lo em upsell</li>
-          <li>Lançar a isca gratuita e o remarketing</li>
-          <li>Fechar as primeiras 2 a 3 collabs ou participações em podcast</li>
-          <li>Pesquisa com compradores para desenhar o curso principal</li>
-        </ul>
-      </div>
-      <div class="tl-row rv">
-        <div class="when"><small>Semanas 10–13</small><h3>Escala</h3></div>
-        <ul class="dots">
-          <li>Gravar o curso principal a partir das dúvidas reais dos compradores</li>
-          <li>Pré-venda do curso para a base (lista, comunidade, engajados)</li>
-          <li>Abrir a primeira turma oficial da mentoria com depoimentos do beta</li>
-          <li>Planejar o primeiro lançamento para a base construída</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 09 MÉTRICAS -->
-<section class="block" id="metricas">
-  <div class="wrap">
-    <div class="eyebrow rv">09 · Métricas</div>
-    <h2 class="rv">O que medir</h2>
-    <div class="rule rv"></div>
-    <div class="grid-3">
-      <div class="card c-rose kpi rv"><div class="big">ROAS</div><small>Kit + bump + upsell</small></div>
-      <div class="card c-beige kpi rv"><div class="big">CPA</div><small>Custo por comprador</small></div>
-      <div class="card c-sage kpi rv"><div class="big">Ascensão</div><small>% que compra o degrau seguinte</small></div>
-    </div>
-    <table class="tbl mt-m rv">
-      <thead><tr><th style="width:36%">Indicador</th><th>Por que importa</th></tr></thead>
-      <tbody>
-        <tr><td>CTR e hook rate por ângulo</td><td data-l="Por que importa">Mostra qual dor chama atenção.</td></tr>
-        <tr><td>Conversão da página</td><td data-l="Por que importa">Indica se a oferta e a promessa estão claras.</td></tr>
-        <tr><td>Taxa de aceite do bump e do upsell</td><td data-l="Por que importa">Determina se o tráfego se paga.</td></tr>
-        <tr><td>Compradores acumulados</td><td data-l="Por que importa">É a audiência real que vai comprar o curso.</td></tr>
-        <tr><td>Aplicações e calls de mentoria</td><td data-l="Por que importa">Previsibilidade do high ticket.</td></tr>
-        <tr><td>Seguidores qualificados e salvamentos</td><td data-l="Por que importa">Saúde da autoridade orgânica.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- CLOSING -->
+<!-- MANIFESTO -->
 <section class="closing">
   <div class="wrap">
     <div class="closing-grid">
-      <div>
-        <div class="eyebrow rv">Próximos passos imediatos</div>
-        <h2 class="rv" style="margin-bottom:34px">Da autoridade técnica à <em>audiência</em> que compra</h2>
-        <ul class="dots">
-          <li class="rv">Reunião com a expert para definir especialidade, cases expostos e números autorizados</li>
-          <li class="rv">Fechar nome, promessa e ticket do kit</li>
-          <li class="rv">Definir orçamento inicial de tráfego para a fase de validação</li>
-          <li class="rv">Agendar a gravação do primeiro lote de criativos e conteúdos-base</li>
-        </ul>
+      <div class="body">
+        <div class="eyebrow rv">Manifesto</div>
+        <h2 class="rv" style="margin-bottom:22px">Arquitetura além da <em>estética</em></h2>
+        <p class="rv">Acreditamos que a arquitetura começa muito antes do primeiro traço. Começa na compreensão do negócio, da marca, do produto e de quem irá consumi-lo.</p>
+        <p class="rv">Unimos arquitetura, comportamento humano, inteligência comercial e estratégia de marca para criar experiências que geram valor.</p>
+        <p class="rv">Desenvolvemos espaços para marcas que querem crescer. Transformamos ideias em negócios. E ensinamos profissionais a enxergar a arquitetura além da estética.</p>
+        <p class="rv last">Criamos espaços para serem vividos, desejados e lembrados. E negócios para vender, crescer e permanecer.</p>
       </div>
-      <div class="ph-wrap" style="justify-self:end;max-width:400px">
-        <div class="ph reveal-img"><img src="img/expert-1.jpg" alt="A expert" data-par="-10" width="559" height="669" loading="lazy" style="object-position:50% 25%"></div>
-      </div>
+      <div class="photo reveal-img"><img src="img/expert-3.jpg" alt="Kelly Matusiak" data-par="-8" width="557" height="724" loading="lazy"></div>
     </div>
-    <div class="foot"><span>Plano Estratégico · Infoproduto Arquitetura</span><span>Mega Social Media · Dezembro 2026</span></div>
+    <div class="foot"><span>Kelly Matusiak · Arquitetura &amp; Negócios</span><span>Mega Social Media · Dezembro 2026</span></div>
   </div>
 </section>
 
@@ -875,76 +1209,53 @@ ul.dots li::before{content:"";position:absolute;left:2px;top:.68em;width:5px;hei
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 (function(){
-  // rating dots
   document.querySelectorAll('.rate').forEach(function(r){
-    var v=+r.dataset.v, h='';
-    for(var i=1;i<=5;i++) h+='<i class="'+(i<=v?'f':'')+'"></i>';
-    r.innerHTML=h; r.setAttribute('aria-label',v+' de 5');
+    var v=+r.dataset.v,h='';for(var i=1;i<=5;i++)h+='<i class="'+(i<=v?'f':'')+'"></i>';
+    r.innerHTML=h;r.setAttribute('aria-label',v+' de 5');
   });
+  var root=document.documentElement,nav=document.getElementById('nav'),bar=document.getElementById('progress');
+  function onScroll(){var y=scrollY,H=root.scrollHeight-innerHeight;nav.classList.toggle('solid',y>60);bar.style.transform='scaleX('+(H>0?y/H:0)+')'}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  var nav=document.getElementById('nav'), bar=document.getElementById('progress');
-  function onScroll(){
-    var y=window.scrollY, H=document.documentElement.scrollHeight-innerHeight;
-    nav.classList.toggle('solid', y>innerHeight*0.85);
-    bar.style.transform='scaleX('+(H>0?y/H:0)+')';
-  }
-  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  document.getElementById('burger').addEventListener('click',function(){document.body.classList.toggle('menu-open')});
+  document.querySelectorAll('#drawer a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('menu-open')})});
+
+  var links=[].slice.call(document.querySelectorAll('.nav ul a'));
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+  links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s)});
 
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hasGsap=window.gsap&&window.ScrollTrigger;
-
-  // flags (dots, bars) via IO — works with or without GSAP
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.4});
-  document.querySelectorAll('.rate,.wbar').forEach(function(el){io.observe(el)});
-
-  // active nav link
-  var links=[].slice.call(document.querySelectorAll('.nav ul a'));
-  var secIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
-  links.forEach(function(a){var s=document.querySelector(a.getAttribute('href')); if(s) secIO.observe(s)});
-
-  if(reduce||!hasGsap){
-    document.documentElement.classList.remove('js');
-    return;
-  }
+  if(reduce||!(window.gsap&&window.ScrollTrigger)){root.classList.remove('js');return}
   gsap.registerPlugin(ScrollTrigger);
 
-  var lenis=new Lenis({duration:1.15,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t))},smoothWheel:true});
+  var lenis=new Lenis({duration:1.15,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t))}});
   lenis.on('scroll',ScrollTrigger.update);
-  gsap.ticker.add(function(t){lenis.raf(t*1000)});
-  gsap.ticker.lagSmoothing(0);
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){
-    a.addEventListener('click',function(ev){var t=document.querySelector(a.getAttribute('href')); if(t){ev.preventDefault(); lenis.scrollTo(t,{offset:-20,duration:1.4})}});
-  });
+  gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(ev){var t=document.querySelector(a.getAttribute('href'));if(t){ev.preventDefault();lenis.scrollTo(t,{offset:-10,duration:1.5})}})});
 
-  // hero intro
   var tl=gsap.timeline({defaults:{ease:'expo.out'}});
-  tl.from('.hero h1 .ln>span',{yPercent:110,duration:1.4,stagger:.12},.15)
-    .from('.hero-in',{opacity:0,y:24,duration:1.2,stagger:.1},.45)
-    .from('.hero-photo .frame',{clipPath:'inset(100% 0 0 0)',duration:1.6,ease:'expo.inOut'},.2)
-    .from('.hero-photo img',{scale:1.25,duration:2.2},.2);
+  tl.from('.hero h1 .ln>span',{yPercent:115,duration:1.5,stagger:.12},.2)
+    .from('.hi',{opacity:0,y:22,duration:1.3,stagger:.1},.5)
+    .from('.hero-photo .photo img',{scale:1.18,duration:2.4},.1);
 
-  // reveals
   gsap.utils.toArray('.rv').forEach(function(el){
-    gsap.to(el,{opacity:1,y:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
+    gsap.to(el,{opacity:1,y:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 89%',once:true}});
   });
   gsap.utils.toArray('.reveal-img').forEach(function(el){
-    gsap.to(el,{clipPath:'inset(0% 0 0 0)',duration:1.6,ease:'expo.inOut',scrollTrigger:{trigger:el,start:'top 82%',once:true}});
-    var img=el.querySelector('img'); if(img) gsap.fromTo(img,{scale:1.2},{scale:1,duration:2,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 82%',once:true}});
+    gsap.to(el,{opacity:1,duration:1.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 85%',once:true}});
+    var img=el.querySelector('img');if(img)gsap.fromTo(img,{scale:1.15},{scale:1,duration:2.4,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 85%',once:true}});
   });
-  // parallax
   gsap.utils.toArray('img[data-par]').forEach(function(img){
     gsap.fromTo(img,{yPercent:0},{yPercent:+img.dataset.par,ease:'none',scrollTrigger:{trigger:img.parentNode,start:'top bottom',end:'bottom top',scrub:true}});
   });
-  // chapter numbers drift
   gsap.utils.toArray('.chapter .num').forEach(function(n){
-    gsap.fromTo(n,{y:40},{y:-40,ease:'none',scrollTrigger:{trigger:n.closest('.chapter'),start:'top bottom',end:'bottom top',scrub:true}});
+    gsap.fromTo(n,{xPercent:8},{xPercent:-8,ease:'none',scrollTrigger:{trigger:n.parentNode,start:'top bottom',end:'bottom top',scrub:true}});
   });
-  // stairs grow
+  gsap.utils.toArray('.vl .L').forEach(function(L,i){
+    gsap.from(L,{yPercent:60,opacity:0,duration:1.2,ease:'expo.out',delay:(i%3)*.08,scrollTrigger:{trigger:'.vender',start:'top 80%',once:true}});
+  });
   if(innerWidth>760){
-    gsap.from('#stairs .step',{scaleY:0,duration:1.3,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'#stairs',start:'top 80%',once:true}});
-    gsap.from('#stairs .step > *',{opacity:0,y:14,duration:.9,ease:'expo.out',stagger:.04,delay:.5,scrollTrigger:{trigger:'#stairs',start:'top 80%',once:true}});
-  } else {
-    gsap.from('#stairs .step',{opacity:0,x:-30,duration:1,ease:'expo.out',stagger:.1,scrollTrigger:{trigger:'#stairs',start:'top 85%',once:true}});
+    gsap.from('#stairs .step',{scaleY:0,duration:1.4,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'#stairs',start:'top 80%',once:true}});
   }
   addEventListener('load',function(){ScrollTrigger.refresh()});
 })();
